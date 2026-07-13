@@ -1,0 +1,53 @@
+E:\Saad\actors\src\main.py:156: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  started_at = datetime.utcnow()
+2026-05-26 11:54:20 [info     ] run_all_start                  run_id=c18c1df1
+2026-05-26 11:54:20 [info     ] discovery_start                known_actors=32 seed_urls=6
+2026-05-26 11:54:20 [info     ] discovery_iteration_start      iteration=1 urls=6
+2026-05-26 11:54:21 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/category/exoskeletons/
+2026-05-26 11:54:21 [info     ] blocked_403_playwright_fallback url=https://en.wikipedia.org/wiki/Powered_exoskeleton
+2026-05-26 11:54:22 [warning  ] http_error                     status=404 url=https://wearablerobotics.com/members/
+2026-05-26 11:56:55 [info     ] extraction_complete            actor_count=25 url=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='ABLE Human Motion' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='Agade SRL' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Againer source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='Angel Robotics' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=AstroShell source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='Bionic Power' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='Buffalo Robot' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Digity source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=HeroWear source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Humotech source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Hypershell source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Kenqing source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=KineteK source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='NextStep Robotics' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name='NX Robotic' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Proteso source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=RoboGolfPro source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=SEEPPO source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Technaid source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Tyromotion source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:56:55 [info     ] new_actor_discovered           name=Vigx source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 11:57:42 [info     ] extraction_complete            actor_count=4 url=https://exoskeletonreport.com/
+2026-05-26 11:57:42 [info     ] new_actor_discovered           name='Fourier Rehab' source=https://exoskeletonreport.com/
+2026-05-26 11:58:07 [info     ] extraction_complete            actor_count=1 url=https://en.wikipedia.org/wiki/Powered_exoskeleton
+2026-05-26 11:58:41 [info     ] extraction_complete            actor_count=1 url=https://exoskeletonstore.com/
+2026-05-26 11:58:41 [info     ] new_actor_discovered           name=Ironhand source=https://exoskeletonstore.com/
+2026-05-26 11:58:47 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/category/exoskeletons/
+2026-05-26 11:58:47 [info     ] discovery_iteration_done       iteration=1 new_actors=23 rate=0.719 total=55
+2026-05-26 11:58:47 [info     ] frontier_empty                 iteration=2
+2026-05-26 11:58:47 [info     ] discovery_complete             confirmed=2 iterations=2 total=55 unconfirmed=53
+2026-05-26 11:58:47 [info     ] state_saved                    actors_file=data/actors.json unconfirmed_file=data/unconfirmed.json
+2026-05-26 11:58:47 [info     ] fr_distributor_search          brand=Auxivo query='Auxivo distributeur France OR Auxivo France revendeur'
+2026-05-26 11:58:58 [info     ] fr_distributor_verdict         brand=Auxivo distributor=None status=Non
+2026-05-26 11:58:58 [info     ] fr_distributor_search          brand='Crimson Dynamics' query='Crimson Dynamics distributeur France OR Crimson Dynamics France revendeur'
+2026-05-26 11:59:03 [info     ] fr_distributor_verdict         brand='Crimson Dynamics' distributor=None status=Non
+2026-05-26 11:59:05 [info     ] acteurs_existing_fields        fields=['Assignee', 'Attachment Summary', 'Attachments', 'Distributeur FR', 'Instagram', 'LinkedIn', 'Name', 'Nom', 'Notes', 'Page produits/catalogue', 'Pays', 'Plateforme e-commerce', 'Qui', 'Segment', 'Site officiel', 'Status', 'X', 'YouTube'] table_id=tblARNIgjgPxAUvzP
+2026-05-26 11:59:05 [info     ] schema_setup_done              created=[] failed=[] skipped=['Nom', 'Segment', 'Pays', 'Site officiel', 'Page produits/catalogue', 'LinkedIn', 'Instagram', 'YouTube', 'X', 'Plateforme e-commerce', 'Distributeur FR', 'Qui', 'Notes']
+2026-05-26 11:59:07 [info     ] airtable_sync_done             upserted=3
+2026-05-26 11:59:09 [warning  ] manual_step_required           filter_field='Distributeur FR' filter_value=Non message="Manual step: create filtered view 'Opportunités FR' where Distributeur FR = Non" view_name='Opportunités FR'
+2026-05-26 11:59:09 [info     ] view_status                    status=manual_step_required view='Opportunités FR'
+2026-05-26 11:59:09 [info     ] sync_complete                  upserted=3
+E:\Saad\actors\src\main.py:198: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  snapshot.finished_at = datetime.utcnow()
+2026-05-26 11:59:09 [info     ] run_all_complete               airtable_upserted=3 confirmed=2 cost_usd=0.0204 errors=0 run_id=c18c1df1

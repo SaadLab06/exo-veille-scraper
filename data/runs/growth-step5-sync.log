@@ -1,0 +1,6 @@
+2026-05-26 23:04:14 [info     ] acteurs_existing_fields        fields=['Distributeur FR', 'Instagram', 'LinkedIn', 'Nom', 'Notes', 'Page produits/catalogue', 'Pays', 'Plateforme e-commerce', 'Qui', 'Segment', 'Site officiel', 'X', 'YouTube'] table_id=tblARNIgjgPxAUvzP
+2026-05-26 23:04:14 [info     ] schema_setup_done              created=[] failed=[] skipped=['Nom', 'Segment', 'Pays', 'Site officiel', 'Page produits/catalogue', 'LinkedIn', 'Instagram', 'YouTube', 'X', 'Plateforme e-commerce', 'Distributeur FR', 'Qui', 'Notes']
+2026-05-26 23:04:22 [info     ] airtable_sync_done             upserted=3
+2026-05-26 23:04:24 [warning  ] manual_step_required           filter_field='Distributeur FR' filter_value=Non message="Manual step: create filtered view 'Opportunités FR' where Distributeur FR = Non" view_name='Opportunités FR'
+2026-05-26 23:04:24 [info     ] view_status                    status=manual_step_required view='Opportunités FR'
+2026-05-26 23:04:24 [info     ] sync_complete                  upserted=3

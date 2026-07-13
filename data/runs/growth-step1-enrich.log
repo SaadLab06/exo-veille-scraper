@@ -1,0 +1,323 @@
+Enriching 55 actors with v2 pipeline (DuckDuckGo + crawl4ai + DeepSeek)...
+2026-05-26 14:21:27 [info     ] enrich_v2_actor_start          index=1 name=Auxivo total=55
+2026-05-26 14:21:28 [info     ] duckduckgo_search_done         count=6 query='Auxivo exoskeleton official website Switzerland'
+2026-05-26 14:21:44 [info     ] official_site_unverified       brand=Auxivo candidate=https://www.auxivo.com
+2026-05-26 14:21:45 [info     ] duckduckgo_search_done         count=8 query='Auxivo distributeur France OR Auxivo France revendeur OR Auxivo France'
+2026-05-26 14:21:59 [info     ] fr_distributor_v2_verdict      brand=Auxivo distributor=DEXIS status=Oui
+2026-05-26 14:21:59 [info     ] enrich_v2_actor_start          index=2 name='Crimson Dynamics' total=55
+2026-05-26 14:22:00 [info     ] duckduckgo_search_done         count=0 query='Crimson Dynamics exoskeleton official website USA'
+2026-05-26 14:22:06 [info     ] official_site_found            brand='Crimson Dynamics' confidence=low url=None
+2026-05-26 14:22:07 [info     ] duckduckgo_search_done         count=0 query='Crimson Dynamics distributeur France OR Crimson Dynamics France revendeur OR Crimson Dynamics France'
+2026-05-26 14:22:18 [info     ] fr_distributor_v2_verdict      brand='Crimson Dynamics' distributor=None status=Non
+2026-05-26 14:22:18 [info     ] enrich_v2_actor_start          index=3 name='Ekso Bionics' total=55
+2026-05-26 14:22:19 [info     ] duckduckgo_search_done         count=0 query='Ekso Bionics exoskeleton official website US'
+2026-05-26 14:22:25 [info     ] official_site_found            brand='Ekso Bionics' confidence=high url=https://www.eksobionics.com
+2026-05-26 14:22:26 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.eksobionics.com
+2026-05-26 14:22:29 [info     ] duckduckgo_search_done         count=0 query='Ekso Bionics distributeur France OR Ekso Bionics France revendeur OR Ekso Bionics France'
+2026-05-26 14:22:58 [info     ] fr_distributor_v2_verdict      brand='Ekso Bionics' distributor=None status=Non
+2026-05-26 14:22:58 [info     ] enrich_v2_actor_start          index=4 name=ReWalk total=55
+2026-05-26 14:22:59 [info     ] duckduckgo_search_done         count=0 query='ReWalk exoskeleton official website US'
+2026-05-26 14:23:04 [info     ] official_site_unverified       brand=ReWalk candidate=https://rewalk.com
+2026-05-26 14:23:04 [info     ] duckduckgo_search_done         count=0 query='ReWalk distributeur France OR ReWalk France revendeur OR ReWalk France'
+2026-05-26 14:23:27 [info     ] fr_distributor_v2_verdict      brand=ReWalk distributor=Ottobock status=Oui
+2026-05-26 14:23:28 [info     ] enrich_v2_actor_start          index=5 name=SuitX total=55
+2026-05-26 14:23:29 [info     ] duckduckgo_search_done         count=0 query='SuitX exoskeleton official website US'
+2026-05-26 14:23:37 [info     ] official_site_found            brand=SuitX confidence=high url=https://suitx.com
+2026-05-26 14:23:38 [info     ] crawl4ai_platform              confidence=0.95 platform=nextjs url=https://suitx.com
+2026-05-26 14:23:42 [info     ] duckduckgo_search_done         count=0 query='SuitX distributeur France OR SuitX France revendeur OR SuitX France'
+2026-05-26 14:24:55 [info     ] fr_distributor_v2_verdict      brand=SuitX distributor=None status=Non
+2026-05-26 14:24:55 [info     ] enrich_v2_actor_start          index=6 name=Ottobock total=55
+2026-05-26 14:24:56 [info     ] duckduckgo_search_done         count=0 query='Ottobock exoskeleton official website DE'
+2026-05-26 14:25:06 [info     ] official_site_found            brand=Ottobock confidence=high url=https://www.ottobock.com
+2026-05-26 14:25:07 [info     ] crawl4ai_platform              confidence=0.95 platform=nextjs url=https://www.ottobock.com
+2026-05-26 14:25:11 [info     ] duckduckgo_search_done         count=0 query='Ottobock distributeur France OR Ottobock France revendeur OR Ottobock France'
+2026-05-26 14:25:26 [info     ] fr_distributor_v2_verdict      brand=Ottobock distributor='Ottobock France' status=Oui
+2026-05-26 14:25:27 [info     ] enrich_v2_actor_start          index=7 name=Cyberdyne total=55
+2026-05-26 14:25:27 [info     ] duckduckgo_search_done         count=0 query='Cyberdyne exoskeleton official website JP'
+2026-05-26 14:25:33 [info     ] official_site_found            brand=Cyberdyne confidence=high url=https://www.cyberdyne.jp
+2026-05-26 14:25:34 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://www.cyberdyne.jp
+2026-05-26 14:25:36 [info     ] duckduckgo_search_done         count=0 query='Cyberdyne distributeur France OR Cyberdyne France revendeur OR Cyberdyne France'
+2026-05-26 14:26:02 [info     ] fr_distributor_v2_verdict      brand=Cyberdyne distributor=None status=Non
+2026-05-26 14:26:02 [info     ] enrich_v2_actor_start          index=8 name=Sarcos total=55
+2026-05-26 14:26:03 [info     ] duckduckgo_search_done         count=0 query='Sarcos exoskeleton official website US'
+2026-05-26 14:26:09 [info     ] official_site_unverified       brand=Sarcos candidate=https://www.sarcos.com
+2026-05-26 14:26:09 [info     ] duckduckgo_search_done         count=0 query='Sarcos distributeur France OR Sarcos France revendeur OR Sarcos France'
+2026-05-26 14:26:35 [info     ] fr_distributor_v2_verdict      brand=Sarcos distributor=Fives status=Oui
+2026-05-26 14:26:35 [info     ] enrich_v2_actor_start          index=9 name='German Bionic' total=55
+2026-05-26 14:26:36 [info     ] duckduckgo_search_done         count=0 query='German Bionic exoskeleton official website DE'
+2026-05-26 14:26:41 [info     ] official_site_found            brand='German Bionic' confidence=high url=https://www.germanbionic.com
+2026-05-26 14:26:42 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.germanbionic.com
+2026-05-26 14:26:45 [info     ] duckduckgo_search_done         count=0 query='German Bionic distributeur France OR German Bionic France revendeur OR German Bionic France'
+2026-05-26 14:27:22 [info     ] fr_distributor_v2_verdict      brand='German Bionic' distributor=None status=Non
+2026-05-26 14:27:23 [info     ] enrich_v2_actor_start          index=10 name=Wandercraft total=55
+2026-05-26 14:27:23 [info     ] duckduckgo_search_done         count=0 query='Wandercraft exoskeleton official website FR'
+2026-05-26 14:27:32 [info     ] official_site_unverified       brand=Wandercraft candidate=https://wandercraft.com
+2026-05-26 14:27:32 [info     ] enrich_v2_actor_start          index=11 name=Comau total=55
+2026-05-26 14:27:33 [info     ] duckduckgo_search_done         count=0 query='Comau exoskeleton official website IT'
+2026-05-26 14:27:39 [info     ] official_site_found            brand=Comau confidence=high url=https://www.comau.com
+2026-05-26 14:27:40 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.comau.com
+2026-05-26 14:27:43 [info     ] duckduckgo_search_done         count=0 query='Comau distributeur France OR Comau France revendeur OR Comau France'
+2026-05-26 14:27:57 [info     ] fr_distributor_v2_verdict      brand=Comau distributor='Comau France' status=Oui
+2026-05-26 14:27:58 [info     ] enrich_v2_actor_start          index=12 name=Skelex total=55
+2026-05-26 14:27:58 [info     ] duckduckgo_search_done         count=0 query='Skelex exoskeleton official website NL'
+2026-05-26 14:28:14 [info     ] official_site_unverified       brand=Skelex candidate=https://skelex.com
+2026-05-26 14:28:15 [info     ] duckduckgo_search_done         count=0 query='Skelex distributeur France OR Skelex France revendeur OR Skelex France'
+2026-05-26 14:28:50 [info     ] fr_distributor_v2_verdict      brand=Skelex distributor=ErgoSanté status=Oui
+2026-05-26 14:28:50 [info     ] enrich_v2_actor_start          index=13 name=Laevo total=55
+2026-05-26 14:28:51 [info     ] duckduckgo_search_done         count=0 query='Laevo exoskeleton official website NL'
+2026-05-26 14:28:59 [info     ] official_site_found            brand=Laevo confidence=medium url=https://www.laevo.com
+2026-05-26 14:29:00 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.laevo.com
+2026-05-26 14:29:04 [info     ] duckduckgo_search_done         count=0 query='Laevo distributeur France OR Laevo France revendeur OR Laevo France'
+2026-05-26 14:29:29 [info     ] fr_distributor_v2_verdict      brand=Laevo distributor=Ergosanté status=Oui
+2026-05-26 14:29:29 [info     ] enrich_v2_actor_start          index=14 name=Noonee total=55
+2026-05-26 14:29:30 [info     ] duckduckgo_search_done         count=0 query='Noonee exoskeleton official website CH'
+2026-05-26 14:29:39 [info     ] official_site_found            brand=Noonee confidence=medium url=https://noonee.com
+2026-05-26 14:29:40 [info     ] crawl4ai_platform              confidence=0.95 platform=shopify url=https://noonee.com
+2026-05-26 14:29:43 [info     ] duckduckgo_search_done         count=0 query='Noonee distributeur France OR Noonee France revendeur OR Noonee France'
+2026-05-26 14:29:52 [info     ] fr_distributor_v2_verdict      brand=Noonee distributor=None status=Non
+2026-05-26 14:29:52 [info     ] enrich_v2_actor_start          index=15 name='Lockheed Martin' total=55
+2026-05-26 14:29:53 [info     ] duckduckgo_search_done         count=0 query='Lockheed Martin exoskeleton official website US'
+2026-05-26 14:30:01 [info     ] official_site_found            brand='Lockheed Martin' confidence=high url=https://www.lockheedmartin.com
+2026-05-26 14:30:02 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://www.lockheedmartin.com
+2026-05-26 14:30:04 [info     ] duckduckgo_search_done         count=0 query='Lockheed Martin distributeur France OR Lockheed Martin France revendeur OR Lockheed Martin France'
+2026-05-26 14:30:30 [info     ] fr_distributor_v2_verdict      brand='Lockheed Martin' distributor=None status=Non
+2026-05-26 14:30:30 [info     ] enrich_v2_actor_start          index=16 name='Parker Hannifin' total=55
+2026-05-26 14:30:31 [info     ] duckduckgo_search_done         count=0 query='Parker Hannifin exoskeleton official website US'
+2026-05-26 14:30:41 [info     ] official_site_unverified       brand='Parker Hannifin' candidate=https://www.parker.com
+2026-05-26 14:30:42 [info     ] duckduckgo_search_done         count=0 query='Parker Hannifin distributeur France OR Parker Hannifin France revendeur OR Parker Hannifin France'
+2026-05-26 14:30:57 [info     ] fr_distributor_v2_verdict      brand='Parker Hannifin' distributor=None status=Non
+2026-05-26 14:30:57 [info     ] enrich_v2_actor_start          index=17 name=Hyundai total=55
+2026-05-26 14:30:58 [info     ] duckduckgo_search_done         count=0 query='Hyundai exoskeleton official website KR'
+2026-05-26 14:31:29 [info     ] official_site_found            brand=Hyundai confidence=medium url=https://www.hyundaimotorgroup.com
+2026-05-26 14:31:32 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.hyundaimotorgroup.com
+2026-05-26 14:31:42 [info     ] duckduckgo_search_done         count=0 query='Hyundai distributeur France OR Hyundai France revendeur OR Hyundai France'
+2026-05-26 14:32:17 [info     ] fr_distributor_v2_verdict      brand=Hyundai distributor=None status=Non
+2026-05-26 14:32:17 [info     ] enrich_v2_actor_start          index=18 name=Samsung total=55
+2026-05-26 14:32:18 [info     ] duckduckgo_search_done         count=0 query='Samsung exoskeleton official website KR'
+2026-05-26 14:32:27 [info     ] official_site_found            brand=Samsung confidence=high url=https://www.samsung.com
+2026-05-26 14:32:28 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.samsung.com
+2026-05-26 14:32:31 [info     ] duckduckgo_search_done         count=0 query='Samsung distributeur France OR Samsung France revendeur OR Samsung France'
+2026-05-26 14:32:51 [info     ] fr_distributor_v2_verdict      brand=Samsung distributor=None status=Non
+2026-05-26 14:32:51 [info     ] enrich_v2_actor_start          index=19 name=Panasonic total=55
+2026-05-26 14:32:52 [info     ] duckduckgo_search_done         count=0 query='Panasonic exoskeleton official website JP'
+2026-05-26 14:33:26 [info     ] official_site_unverified       brand=Panasonic candidate=https://industrial.panasonic.com/jp
+2026-05-26 14:33:27 [info     ] duckduckgo_search_done         count=0 query='Panasonic distributeur France OR Panasonic France revendeur OR Panasonic France'
+2026-05-26 14:33:39 [info     ] fr_distributor_v2_verdict      brand=Panasonic distributor='Panasonic France SAS' status=Oui
+2026-05-26 14:33:39 [info     ] enrich_v2_actor_start          index=20 name=Honda total=55
+2026-05-26 14:33:40 [info     ] duckduckgo_search_done         count=0 query='Honda exoskeleton official website JP'
+2026-05-26 14:33:53 [info     ] official_site_found            brand=Honda confidence=high url=https://www.honda.co.jp
+2026-05-26 14:33:55 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.honda.co.jp
+2026-05-26 14:33:58 [info     ] duckduckgo_search_done         count=0 query='Honda distributeur France OR Honda France revendeur OR Honda France'
+2026-05-26 14:34:23 [info     ] fr_distributor_v2_verdict      brand=Honda distributor='Honda Motor Europe (France)' status=Oui
+2026-05-26 14:34:24 [info     ] enrich_v2_actor_start          index=21 name=Toyota total=55
+2026-05-26 14:34:24 [info     ] duckduckgo_search_done         count=0 query='Toyota exoskeleton official website JP'
+2026-05-26 14:34:47 [info     ] official_site_found            brand=Toyota confidence=high url=https://www.toyota.co.jp
+2026-05-26 14:34:48 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.toyota.co.jp
+2026-05-26 14:34:51 [info     ] duckduckgo_search_done         count=0 query='Toyota distributeur France OR Toyota France revendeur OR Toyota France'
+2026-05-26 14:35:02 [info     ] fr_distributor_v2_verdict      brand=Toyota distributor=None status=Non
+2026-05-26 14:35:02 [info     ] enrich_v2_actor_start          index=22 name='Fourier Intelligence' total=55
+2026-05-26 14:35:03 [info     ] duckduckgo_search_done         count=0 query='Fourier Intelligence exoskeleton official website CN'
+2026-05-26 14:35:09 [info     ] official_site_unverified       brand='Fourier Intelligence' candidate=https://www.fourierintelligence.com
+2026-05-26 14:35:10 [info     ] duckduckgo_search_done         count=0 query='Fourier Intelligence distributeur France OR Fourier Intelligence France revendeur OR Fourier Intelligence France'
+2026-05-26 14:35:28 [info     ] fr_distributor_v2_verdict      brand='Fourier Intelligence' distributor=Proteor status=Oui
+2026-05-26 14:35:28 [info     ] enrich_v2_actor_start          index=23 name='ULS Robotics' total=55
+2026-05-26 14:35:29 [info     ] duckduckgo_search_done         count=0 query='ULS Robotics exoskeleton official website CN'
+2026-05-26 14:35:38 [info     ] official_site_found            brand='ULS Robotics' confidence=medium url=https://ulsrobotics.com
+2026-05-26 14:35:40 [info     ] crawl4ai_platform              confidence=0.95 platform=shopify url=https://ulsrobotics.com
+2026-05-26 14:35:44 [info     ] duckduckgo_search_done         count=0 query='ULS Robotics distributeur France OR ULS Robotics France revendeur OR ULS Robotics France'
+2026-05-26 14:35:53 [info     ] fr_distributor_v2_verdict      brand='ULS Robotics' distributor=None status=Non
+2026-05-26 14:35:53 [info     ] enrich_v2_actor_start          index=24 name=ExoAtlet total=55
+2026-05-26 14:35:54 [info     ] duckduckgo_search_done         count=0 query='ExoAtlet exoskeleton official website RU'
+2026-05-26 14:36:01 [info     ] official_site_found            brand=ExoAtlet confidence=high url=https://exoatlet.ru
+2026-05-26 14:36:02 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://exoatlet.ru
+2026-05-26 14:36:05 [info     ] duckduckgo_search_done         count=0 query='ExoAtlet distributeur France OR ExoAtlet France revendeur OR ExoAtlet France'
+2026-05-26 14:36:11 [info     ] fr_distributor_v2_verdict      brand=ExoAtlet distributor=None status=Non
+2026-05-26 14:36:11 [info     ] enrich_v2_actor_start          index=25 name=Indego total=55
+2026-05-26 14:36:12 [info     ] duckduckgo_search_done         count=0 query='Indego exoskeleton official website US'
+2026-05-26 14:36:25 [info     ] official_site_found            brand=Indego confidence=high url=https://www.indego.com
+2026-05-26 14:36:25 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.indego.com
+2026-05-26 14:36:29 [info     ] duckduckgo_search_done         count=0 query='Indego distributeur France OR Indego France revendeur OR Indego France'
+2026-05-26 14:37:20 [info     ] fr_distributor_v2_verdict      brand=Indego distributor=None status=Non
+2026-05-26 14:37:20 [info     ] enrich_v2_actor_start          index=26 name='Rex Bionics' total=55
+2026-05-26 14:37:21 [info     ] duckduckgo_search_done         count=0 query='Rex Bionics exoskeleton official website NZ'
+2026-05-26 14:37:33 [info     ] official_site_found            brand='Rex Bionics' confidence=high url=https://www.rexbionics.com
+2026-05-26 14:37:35 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.rexbionics.com
+2026-05-26 14:37:38 [info     ] duckduckgo_search_done         count=0 query='Rex Bionics distributeur France OR Rex Bionics France revendeur OR Rex Bionics France'
+2026-05-26 14:38:02 [info     ] fr_distributor_v2_verdict      brand='Rex Bionics' distributor=None status=Non
+2026-05-26 14:38:02 [info     ] enrich_v2_actor_start          index=27 name=Hocoma total=55
+2026-05-26 14:38:03 [info     ] duckduckgo_search_done         count=0 query='Hocoma exoskeleton official website CH'
+2026-05-26 14:38:10 [info     ] official_site_found            brand=Hocoma confidence=high url=https://www.hocoma.com
+2026-05-26 14:38:11 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.hocoma.com
+2026-05-26 14:38:13 [info     ] duckduckgo_search_done         count=0 query='Hocoma distributeur France OR Hocoma France revendeur OR Hocoma France'
+2026-05-26 14:38:29 [info     ] fr_distributor_v2_verdict      brand=Hocoma distributor='DIH France' status=Oui
+2026-05-26 14:38:30 [info     ] enrich_v2_actor_start          index=28 name='Bionik Laboratories' total=55
+2026-05-26 14:38:30 [info     ] duckduckgo_search_done         count=0 query='Bionik Laboratories exoskeleton official website CA'
+2026-05-26 14:38:44 [info     ] official_site_found            brand='Bionik Laboratories' confidence=high url=https://bioniklabs.com
+2026-05-26 14:38:45 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://bioniklabs.com
+2026-05-26 14:38:48 [info     ] duckduckgo_search_done         count=0 query='Bionik Laboratories distributeur France OR Bionik Laboratories France revendeur OR Bionik Laboratories France'
+2026-05-26 14:39:20 [info     ] fr_distributor_v2_verdict      brand='Bionik Laboratories' distributor='SSB Mobility' status=Oui
+2026-05-26 14:39:20 [info     ] enrich_v2_actor_start          index=29 name=Myomo total=55
+2026-05-26 14:39:21 [info     ] duckduckgo_search_done         count=0 query='Myomo exoskeleton official website US'
+2026-05-26 14:39:26 [info     ] official_site_found            brand=Myomo confidence=high url=https://myomo.com
+2026-05-26 14:39:27 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://myomo.com
+2026-05-26 14:39:30 [info     ] duckduckgo_search_done         count=0 query='Myomo distributeur France OR Myomo France revendeur OR Myomo France'
+2026-05-26 14:39:54 [info     ] fr_distributor_v2_verdict      brand=Myomo distributor=Proteor status=Oui
+2026-05-26 14:39:54 [info     ] enrich_v2_actor_start          index=30 name=Bioservo total=55
+2026-05-26 14:39:55 [info     ] duckduckgo_search_done         count=0 query='Bioservo exoskeleton official website SE'
+2026-05-26 14:40:04 [info     ] official_site_found            brand=Bioservo confidence=high url=https://www.bioservo.com
+2026-05-26 14:40:05 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.bioservo.com
+2026-05-26 14:40:08 [info     ] duckduckgo_search_done         count=0 query='Bioservo distributeur France OR Bioservo France revendeur OR Bioservo France'
+2026-05-26 14:40:43 [info     ] fr_distributor_v2_verdict      brand=Bioservo distributor=None status=Non
+2026-05-26 14:40:44 [info     ] enrich_v2_actor_start          index=31 name=Exhauss total=55
+2026-05-26 14:40:44 [info     ] duckduckgo_search_done         count=0 query='Exhauss exoskeleton official website FR'
+2026-05-26 14:41:03 [info     ] official_site_unverified       brand=Exhauss candidate=https://www.exhauss.com
+2026-05-26 14:41:03 [info     ] enrich_v2_actor_start          index=32 name=Mawashi total=55
+2026-05-26 14:41:04 [info     ] duckduckgo_search_done         count=0 query='Mawashi exoskeleton official website CA'
+2026-05-26 14:41:18 [info     ] official_site_found            brand=Mawashi confidence=high url=https://mawashi.net
+2026-05-26 14:41:20 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://mawashi.net
+2026-05-26 14:41:24 [info     ] duckduckgo_search_done         count=0 query='Mawashi distributeur France OR Mawashi France revendeur OR Mawashi France'
+2026-05-26 14:41:35 [info     ] fr_distributor_v2_verdict      brand=Mawashi distributor=None status=Non
+2026-05-26 14:41:35 [info     ] enrich_v2_actor_start          index=33 name='ABLE Human Motion' total=55
+2026-05-26 14:41:36 [info     ] duckduckgo_search_done         count=0 query='ABLE Human Motion exoskeleton official website Spain'
+2026-05-26 14:41:47 [info     ] official_site_found            brand='ABLE Human Motion' confidence=medium url=https://www.ablehumanmotion.com
+2026-05-26 14:41:48 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.ablehumanmotion.com
+2026-05-26 14:41:53 [info     ] duckduckgo_search_done         count=0 query='ABLE Human Motion distributeur France OR ABLE Human Motion France revendeur OR ABLE Human Motion France'
+2026-05-26 14:42:05 [info     ] fr_distributor_v2_verdict      brand='ABLE Human Motion' distributor=None status=Non
+2026-05-26 14:42:05 [info     ] enrich_v2_actor_start          index=34 name='Agade SRL' total=55
+2026-05-26 14:42:06 [info     ] duckduckgo_search_done         count=0 query='Agade SRL exoskeleton official website Italy'
+2026-05-26 14:42:16 [info     ] official_site_found            brand='Agade SRL' confidence=low url=None
+2026-05-26 14:42:17 [info     ] duckduckgo_search_done         count=0 query='Agade SRL distributeur France OR Agade SRL France revendeur OR Agade SRL France'
+2026-05-26 14:42:29 [info     ] fr_distributor_v2_verdict      brand='Agade SRL' distributor=None status=Non
+2026-05-26 14:42:29 [info     ] enrich_v2_actor_start          index=35 name=Againer total=55
+2026-05-26 14:42:30 [info     ] duckduckgo_search_done         count=0 query='Againer exoskeleton official website'
+2026-05-26 14:42:42 [info     ] official_site_found            brand=Againer confidence=high url=https://www.againer.com
+2026-05-26 14:42:43 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://www.againer.com
+2026-05-26 14:42:47 [info     ] duckduckgo_search_done         count=0 query='Againer distributeur France OR Againer France revendeur OR Againer France'
+2026-05-26 14:43:00 [info     ] fr_distributor_v2_verdict      brand=Againer distributor=None status=Non
+2026-05-26 14:43:00 [info     ] enrich_v2_actor_start          index=36 name='Angel Robotics' total=55
+2026-05-26 14:43:02 [info     ] duckduckgo_search_done         count=0 query='Angel Robotics exoskeleton official website South Korea'
+2026-05-26 14:43:10 [info     ] official_site_found            brand='Angel Robotics' confidence=high url=https://www.angel-robotics.com
+2026-05-26 14:43:11 [info     ] crawl4ai_platform              confidence=0.5 platform=nextjs url=https://www.angel-robotics.com
+2026-05-26 14:43:15 [info     ] duckduckgo_search_done         count=0 query='Angel Robotics distributeur France OR Angel Robotics France revendeur OR Angel Robotics France'
+2026-05-26 14:43:42 [info     ] fr_distributor_v2_verdict      brand='Angel Robotics' distributor=None status=Non
+2026-05-26 14:43:42 [info     ] enrich_v2_actor_start          index=37 name=AstroShell total=55
+2026-05-26 14:43:44 [info     ] duckduckgo_search_done         count=0 query='AstroShell exoskeleton official website'
+2026-05-26 14:43:47 [info     ] official_site_found            brand=AstroShell confidence=low url=None
+2026-05-26 14:43:48 [info     ] duckduckgo_search_done         count=0 query='AstroShell distributeur France OR AstroShell France revendeur OR AstroShell France'
+2026-05-26 14:43:55 [info     ] fr_distributor_v2_verdict      brand=AstroShell distributor=None status=Non
+2026-05-26 14:43:56 [info     ] enrich_v2_actor_start          index=38 name='Bionic Power' total=55
+2026-05-26 14:43:57 [info     ] duckduckgo_search_done         count=0 query='Bionic Power exoskeleton official website Canada'
+2026-05-26 14:44:05 [info     ] official_site_found            brand='Bionic Power' confidence=medium url=https://bionicpower.com
+2026-05-26 14:44:06 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://bionicpower.com
+2026-05-26 14:44:08 [info     ] page_needs_playwright_auto_fallback url=https://bionicpower.com
+2026-05-26 14:44:13 [info     ] duckduckgo_search_done         count=0 query='Bionic Power distributeur France OR Bionic Power France revendeur OR Bionic Power France'
+2026-05-26 14:44:23 [info     ] fr_distributor_v2_verdict      brand='Bionic Power' distributor=None status=Non
+2026-05-26 14:44:23 [info     ] enrich_v2_actor_start          index=39 name='Buffalo Robot' total=55
+2026-05-26 14:44:25 [info     ] duckduckgo_search_done         count=0 query='Buffalo Robot exoskeleton official website China'
+2026-05-26 14:44:33 [info     ] official_site_found            brand='Buffalo Robot' confidence=medium url=https://www.buffalorobot.com
+2026-05-26 14:44:34 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://www.buffalorobot.com
+2026-05-26 14:44:35 [info     ] page_needs_playwright_auto_fallback url=https://www.buffalorobot.com
+2026-05-26 14:44:37 [warning  ] fetch_error                    attempt=0 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://www.buffalorobot.com
+2026-05-26 14:44:38 [info     ] page_needs_playwright_auto_fallback url=https://www.buffalorobot.com
+2026-05-26 14:44:40 [warning  ] fetch_error                    attempt=1 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://www.buffalorobot.com
+2026-05-26 14:44:42 [info     ] page_needs_playwright_auto_fallback url=https://www.buffalorobot.com
+2026-05-26 14:44:44 [warning  ] fetch_error                    attempt=2 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://www.buffalorobot.com
+2026-05-26 14:44:48 [error    ] fetch_failed_all_retries       error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://www.buffalorobot.com
+2026-05-26 14:44:49 [info     ] duckduckgo_search_done         count=0 query='Buffalo Robot distributeur France OR Buffalo Robot France revendeur OR Buffalo Robot France'
+2026-05-26 14:45:01 [info     ] fr_distributor_v2_verdict      brand='Buffalo Robot' distributor=None status=Non
+2026-05-26 14:45:02 [info     ] enrich_v2_actor_start          index=40 name=Digity total=55
+2026-05-26 14:45:03 [info     ] duckduckgo_search_done         count=0 query='Digity exoskeleton official website Germany'
+2026-05-26 14:45:09 [info     ] official_site_found            brand=Digity confidence=low url=None
+2026-05-26 14:45:11 [info     ] duckduckgo_search_done         count=0 query='Digity distributeur France OR Digity France revendeur OR Digity France'
+2026-05-26 14:45:30 [info     ] fr_distributor_v2_verdict      brand=Digity distributor=None status=Non
+2026-05-26 14:45:30 [info     ] enrich_v2_actor_start          index=41 name=HeroWear total=55
+2026-05-26 14:45:31 [info     ] duckduckgo_search_done         count=0 query='HeroWear exoskeleton official website United States'
+2026-05-26 14:45:39 [info     ] official_site_found            brand=HeroWear confidence=high url=https://herowearexo.com
+2026-05-26 14:45:39 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://herowearexo.com
+2026-05-26 14:45:42 [info     ] duckduckgo_search_done         count=0 query='HeroWear distributeur France OR HeroWear France revendeur OR HeroWear France'
+2026-05-26 14:45:57 [info     ] fr_distributor_v2_verdict      brand=HeroWear distributor=None status=Non
+2026-05-26 14:45:57 [info     ] enrich_v2_actor_start          index=42 name=Humotech total=55
+2026-05-26 14:45:58 [info     ] duckduckgo_search_done         count=0 query='Humotech exoskeleton official website United States'
+2026-05-26 14:46:06 [info     ] official_site_found            brand=Humotech confidence=high url=https://www.humotech.com
+2026-05-26 14:46:07 [info     ] crawl4ai_platform              confidence=0.85 platform=woocommerce url=https://www.humotech.com
+2026-05-26 14:46:10 [info     ] duckduckgo_search_done         count=0 query='Humotech distributeur France OR Humotech France revendeur OR Humotech France'
+2026-05-26 14:46:21 [info     ] fr_distributor_v2_verdict      brand=Humotech distributor=None status=Non
+2026-05-26 14:46:21 [info     ] enrich_v2_actor_start          index=43 name=Hypershell total=55
+2026-05-26 14:46:22 [info     ] duckduckgo_search_done         count=0 query='Hypershell exoskeleton official website China'
+2026-05-26 14:46:32 [info     ] official_site_found            brand=Hypershell confidence=high url=https://www.hypershell.com
+2026-05-26 14:46:33 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://www.hypershell.com
+2026-05-26 14:46:38 [info     ] duckduckgo_search_done         count=0 query='Hypershell distributeur France OR Hypershell France revendeur OR Hypershell France'
+2026-05-26 14:46:50 [info     ] fr_distributor_v2_verdict      brand=Hypershell distributor=None status=Non
+2026-05-26 14:46:50 [info     ] enrich_v2_actor_start          index=44 name=Kenqing total=55
+2026-05-26 14:46:52 [info     ] duckduckgo_search_done         count=0 query='Kenqing exoskeleton official website China'
+2026-05-26 14:46:56 [info     ] official_site_found            brand=Kenqing confidence=low url=None
+2026-05-26 14:46:57 [info     ] duckduckgo_search_done         count=0 query='Kenqing distributeur France OR Kenqing France revendeur OR Kenqing France'
+2026-05-26 14:47:07 [info     ] fr_distributor_v2_verdict      brand=Kenqing distributor=None status=Non
+2026-05-26 14:47:07 [info     ] enrich_v2_actor_start          index=45 name=KineteK total=55
+2026-05-26 14:47:08 [info     ] duckduckgo_search_done         count=0 query='KineteK exoskeleton official website Italy'
+2026-05-26 14:47:36 [info     ] official_site_found            brand=KineteK confidence=low url=None
+2026-05-26 14:47:37 [info     ] duckduckgo_search_done         count=0 query='KineteK distributeur France OR KineteK France revendeur OR KineteK France'
+2026-05-26 14:47:51 [info     ] fr_distributor_v2_verdict      brand=KineteK distributor=Médimex status=Oui
+2026-05-26 14:47:52 [info     ] enrich_v2_actor_start          index=46 name='NextStep Robotics' total=55
+2026-05-26 14:47:52 [info     ] duckduckgo_search_done         count=0 query='NextStep Robotics exoskeleton official website United States'
+2026-05-26 14:48:04 [info     ] official_site_unverified       brand='NextStep Robotics' candidate=https://nextsteprobotics.com
+2026-05-26 14:48:04 [info     ] duckduckgo_search_done         count=0 query='NextStep Robotics distributeur France OR NextStep Robotics France revendeur OR NextStep Robotics France'
+2026-05-26 14:48:15 [info     ] fr_distributor_v2_verdict      brand='NextStep Robotics' distributor=None status=Non
+2026-05-26 14:48:15 [info     ] enrich_v2_actor_start          index=47 name='NX Robotic' total=55
+2026-05-26 14:48:16 [info     ] duckduckgo_search_done         count=0 query='NX Robotic exoskeleton official website India'
+2026-05-26 14:48:28 [info     ] official_site_found            brand='NX Robotic' confidence=low url=None
+2026-05-26 14:48:29 [info     ] duckduckgo_search_done         count=0 query='NX Robotic distributeur France OR NX Robotic France revendeur OR NX Robotic France'
+2026-05-26 14:48:43 [info     ] fr_distributor_v2_verdict      brand='NX Robotic' distributor=None status=Non
+2026-05-26 14:48:43 [info     ] enrich_v2_actor_start          index=48 name=Proteso total=55
+2026-05-26 14:48:44 [info     ] duckduckgo_search_done         count=0 query='Proteso exoskeleton official website'
+2026-05-26 14:48:54 [info     ] official_site_unverified       brand=Proteso candidate=https://proteso.com
+2026-05-26 14:48:54 [info     ] duckduckgo_search_done         count=0 query='Proteso distributeur France OR Proteso France revendeur OR Proteso France'
+2026-05-26 14:49:09 [info     ] fr_distributor_v2_verdict      brand=Proteso distributor=None status=Non
+2026-05-26 14:49:09 [info     ] enrich_v2_actor_start          index=49 name=RoboGolfPro total=55
+2026-05-26 14:49:10 [info     ] duckduckgo_search_done         count=0 query='RoboGolfPro exoskeleton official website Spain'
+2026-05-26 14:49:17 [info     ] official_site_found            brand=RoboGolfPro confidence=low url=None
+2026-05-26 14:49:18 [info     ] duckduckgo_search_done         count=0 query='RoboGolfPro distributeur France OR RoboGolfPro France revendeur OR RoboGolfPro France'
+2026-05-26 14:49:26 [info     ] fr_distributor_v2_verdict      brand=RoboGolfPro distributor=None status=Non
+2026-05-26 14:49:26 [info     ] enrich_v2_actor_start          index=50 name=SEEPPO total=55
+2026-05-26 14:49:27 [info     ] duckduckgo_search_done         count=0 query='SEEPPO exoskeleton official website Slovakia'
+2026-05-26 14:49:33 [info     ] official_site_found            brand=SEEPPO confidence=low url=None
+2026-05-26 14:49:34 [info     ] duckduckgo_search_done         count=0 query='SEEPPO distributeur France OR SEEPPO France revendeur OR SEEPPO France'
+2026-05-26 14:49:46 [info     ] fr_distributor_v2_verdict      brand=SEEPPO distributor=None status=Non
+2026-05-26 14:49:47 [info     ] enrich_v2_actor_start          index=51 name=Technaid total=55
+2026-05-26 14:49:47 [info     ] duckduckgo_search_done         count=0 query='Technaid exoskeleton official website Spain'
+2026-05-26 14:49:57 [info     ] official_site_found            brand=Technaid confidence=high url=https://www.technaid.com
+2026-05-26 14:49:59 [info     ] crawl4ai_platform              confidence=0.7 platform=woocommerce url=https://www.technaid.com
+2026-05-26 14:50:07 [info     ] duckduckgo_search_done         count=0 query='Technaid distributeur France OR Technaid France revendeur OR Technaid France'
+2026-05-26 14:50:20 [info     ] fr_distributor_v2_verdict      brand=Technaid distributor='Bastide Le Confort Médical' status=Oui
+2026-05-26 14:50:20 [info     ] enrich_v2_actor_start          index=52 name=Tyromotion total=55
+2026-05-26 14:50:21 [info     ] duckduckgo_search_done         count=0 query='Tyromotion exoskeleton official website Austria'
+2026-05-26 14:50:29 [info     ] official_site_found            brand=Tyromotion confidence=high url=https://tyromotion.com
+2026-05-26 14:50:31 [info     ] crawl4ai_platform              confidence=0.5 platform=magento url=https://tyromotion.com
+2026-05-26 14:50:36 [info     ] duckduckgo_search_done         count=0 query='Tyromotion distributeur France OR Tyromotion France revendeur OR Tyromotion France'
+2026-05-26 14:51:01 [info     ] fr_distributor_v2_verdict      brand=Tyromotion distributor='DIH Holding France SAS' status=Oui
+2026-05-26 14:51:01 [info     ] enrich_v2_actor_start          index=53 name=Vigx total=55
+2026-05-26 14:51:02 [info     ] duckduckgo_search_done         count=0 query='Vigx exoskeleton official website'
+2026-05-26 14:51:20 [info     ] official_site_found            brand=Vigx confidence=low url=None
+2026-05-26 14:51:21 [info     ] duckduckgo_search_done         count=0 query='Vigx distributeur France OR Vigx France revendeur OR Vigx France'
+2026-05-26 14:51:37 [info     ] fr_distributor_v2_verdict      brand=Vigx distributor=None status=Non
+2026-05-26 14:51:37 [info     ] enrich_v2_actor_start          index=54 name='Fourier Rehab' total=55
+2026-05-26 14:51:37 [info     ] duckduckgo_search_done         count=0 query='Fourier Rehab exoskeleton official website China'
+2026-05-26 14:52:07 [info     ] official_site_unverified       brand='Fourier Rehab' candidate=https://www.fourierrehab.com
+2026-05-26 14:52:08 [info     ] duckduckgo_search_done         count=0 query='Fourier Rehab distributeur France OR Fourier Rehab France revendeur OR Fourier Rehab France'
+2026-05-26 14:52:27 [info     ] fr_distributor_v2_verdict      brand='Fourier Rehab' distributor=None status=Non
+2026-05-26 14:52:28 [info     ] enrich_v2_actor_start          index=55 name=Ironhand total=55
+2026-05-26 14:52:28 [info     ] duckduckgo_search_done         count=0 query='Ironhand exoskeleton official website Sweden'
+2026-05-26 14:52:42 [info     ] official_site_found            brand=Ironhand confidence=high url=https://ironhand.com
+2026-05-26 14:52:44 [info     ] crawl4ai_platform              confidence=0.0 platform=generic url=https://ironhand.com
+2026-05-26 14:52:46 [info     ] page_needs_playwright_auto_fallback url=https://ironhand.com
+2026-05-26 14:52:51 [warning  ] fetch_error                    attempt=0 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://ironhand.com
+2026-05-26 14:52:53 [info     ] page_needs_playwright_auto_fallback url=https://ironhand.com
+2026-05-26 14:52:56 [warning  ] fetch_error                    attempt=1 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://ironhand.com
+2026-05-26 14:52:59 [info     ] page_needs_playwright_auto_fallback url=https://ironhand.com
+2026-05-26 14:53:02 [warning  ] fetch_error                    attempt=2 error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://ironhand.com
+2026-05-26 14:53:06 [error    ] fetch_failed_all_retries       error='Page.content: Unable to retrieve content because the page is navigating and changing the content.' url=https://ironhand.com
+2026-05-26 14:53:08 [info     ] duckduckgo_search_done         count=0 query='Ironhand distributeur France OR Ironhand France revendeur OR Ironhand France'
+2026-05-26 14:53:34 [info     ] fr_distributor_v2_verdict      brand=Ironhand distributor=Techni-Mesure status=Oui
+Enrichment complete. 55 actors processed.
+Persisted to data/actors.json.
+Total LLM cost: $0.0737

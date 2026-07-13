@@ -1,0 +1,130 @@
+2026-05-26 21:21:26 [info     ] discovery_start                known_actors=67 seed_urls=56
+2026-05-26 21:21:26 [info     ] discovery_iteration_start      iteration=1 urls=56
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://www.grandviewresearch.com/industry-analysis/exoskeleton-market
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://www.bisresearch.com/industry-report/medical-exoskeleton-market.html
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://www.alliedmarketresearch.com/exoskeleton-market-A06478
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://en.wikipedia.org/wiki/Category:Powered_exoskeletons
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/exoskeletons/
+2026-05-26 21:21:31 [info     ] blocked_403_playwright_fallback url=https://en.wikipedia.org/wiki/Powered_exoskeleton
+2026-05-26 21:21:34 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/category/exoskeletons/
+2026-05-26 21:21:34 [warning  ] http_error                     status=404 url=https://www.wevolver.com/article/the-top-exoskeleton-companies-leading-the-future-of-mobility
+2026-05-26 21:21:34 [info     ] blocked_403_playwright_fallback url=https://medicalexpo.com/medical-manufacturer/exoskeleton-1.html
+2026-05-26 21:21:34 [warning  ] http_error                     status=410 url=https://www.researchandmarkets.com/reports/4622334/global-exoskeleton-market
+2026-05-26 21:21:35 [warning  ] http_error                     status=404 url=https://wearablerobotics.com/members/
+2026-05-26 21:21:35 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/companies-list/
+2026-05-26 21:21:36 [warning  ] http_error                     status=404 url=https://industrytoday.com/exoskeletons-the-rise-of-the-machine-augmented-worker/
+2026-05-26 21:21:36 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/2024/01/the-leading-exoskeleton-companies-in-2024/
+2026-05-26 21:21:36 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/category/news/
+2026-05-26 21:21:37 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/category/medical-exoskeletons-and-exosuits/
+2026-05-26 21:21:37 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/category/industrial-exoskeletons-and-exosuits/
+2026-05-26 21:21:38 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/category/military-and-defense-exoskeletons/
+2026-05-26 21:21:38 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/category/consumer-exoskeletons-and-exosuits/
+2026-05-26 21:21:39 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/tag/industrial-exoskeletons/
+2026-05-26 21:21:40 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/tag/consumer-exoskeletons/
+2026-05-26 21:21:40 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/tag/military-exoskeletons/
+2026-05-26 21:21:41 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/wp/2024/
+2026-05-26 21:21:41 [warning  ] http_error                     status=404 url=https://exoskeletonreport.com/wp/2025/
+2026-05-26 21:22:09 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/ekso-bionics/
+2026-05-26 21:22:09 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/wandercraft/
+2026-05-26 21:22:10 [info     ] blocked_403_playwright_fallback url=https://en.wikipedia.org/wiki/List_of_powered_exoskeletons
+2026-05-26 21:22:10 [info     ] blocked_403_playwright_fallback url=https://en.wikipedia.org/wiki/Exoskeleton_(human-augmented)
+2026-05-26 21:22:19 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/rewalk/
+2026-05-26 21:22:19 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/sarcos/
+2026-05-26 21:22:27 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/ottobock/
+2026-05-26 21:22:27 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/cyberdyne/
+2026-05-26 21:22:35 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/skelex/
+2026-05-26 21:22:36 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/laevo/
+2026-05-26 21:22:39 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/german-bionic/
+2026-05-26 21:22:40 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/atoun/
+2026-05-26 21:22:43 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/innophys/
+2026-05-26 21:22:44 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/cyberdyne-inc/
+2026-05-26 21:22:49 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/fourier-intelligence/
+2026-05-26 21:22:49 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/uls-robotics/
+2026-05-26 21:22:52 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/rewalk-robotics/
+2026-05-26 21:22:53 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/hyundai/
+2026-05-26 21:23:01 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/samsung/
+2026-05-26 21:23:01 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/lg/
+2026-05-26 21:23:07 [info     ] blocked_403_playwright_fallback url=https://www.therobotreport.com/tag/india/
+2026-05-26 21:25:02 [info     ] extraction_complete            actor_count=25 url=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 21:25:02 [info     ] new_actor_discovered           name='NX Robotic Rehabilitation' source=https://exoskeletonreport.com/product-category/exoskeleton-catalog/
+2026-05-26 21:25:50 [info     ] extraction_complete            actor_count=3 url=https://exoskeletonreport.com/
+2026-05-26 21:26:27 [info     ] extraction_complete            actor_count=2 url=https://en.wikipedia.org/wiki/Powered_exoskeleton
+2026-05-26 21:26:55 [info     ] extraction_complete            actor_count=1 url=https://exoskeletonstore.com/
+2026-05-26 21:26:59 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/category/exoskeletons/
+2026-05-26 21:27:05 [info     ] extraction_complete            actor_count=0 url=https://en.wikipedia.org/wiki/Category:Powered_exoskeletons
+2026-05-26 21:27:09 [info     ] extraction_complete            actor_count=0 url=https://en.wikipedia.org/wiki/List_of_powered_exoskeletons
+2026-05-26 21:27:13 [info     ] extraction_complete            actor_count=0 url=https://en.wikipedia.org/wiki/Exoskeleton_(human-augmented)
+2026-05-26 21:27:17 [info     ] extraction_complete            actor_count=0 url=https://www.bisresearch.com/industry-report/medical-exoskeleton-market.html
+2026-05-26 21:27:20 [info     ] extraction_complete            actor_count=0 url=https://www.grandviewresearch.com/industry-analysis/exoskeleton-market
+2026-05-26 21:27:27 [info     ] extraction_complete            actor_count=0 url=https://www.alliedmarketresearch.com/exoskeleton-market-A06478
+2026-05-26 21:31:20 [info     ] extraction_complete            actor_count=31 url=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Elbit Systems Ltd.' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Lockheed Martin Corporation' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Northrop Grumman' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Rheinmetall AG' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name=QinetiQ source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='BAE Systems PLC' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Thales Group' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Saab AB' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='Aselsan A.S' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:20 [info     ] new_actor_discovered           name='General Dynamic Corporation' source=https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html
+2026-05-26 21:31:24 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/exoskeletons/
+2026-05-26 21:31:30 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/wandercraft/
+2026-05-26 21:31:35 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/ekso-bionics/
+2026-05-26 21:31:39 [info     ] extraction_complete            actor_count=0 url=https://medicalexpo.com/medical-manufacturer/exoskeleton-1.html
+2026-05-26 21:31:45 [info     ] extraction_complete            actor_count=0 url=https://www.fortunebusinessinsights.com/exoskeleton-market-103924
+2026-05-26 21:34:09 [info     ] extraction_complete            actor_count=25 url=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:09 [info     ] new_actor_discovered           name='Ekso Bionics Holdings Inc.' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:09 [info     ] new_actor_discovered           name='Ottobock SE & Co. KGaA' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:09 [info     ] new_actor_discovered           name='Parker Hannifin Corporation' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:09 [info     ] new_actor_discovered           name='Sarcos Technology & Robotics Corporation' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:09 [info     ] new_actor_discovered           name='Bioservo Technologies AB' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:10 [info     ] new_actor_discovered           name=Innophys source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:10 [info     ] new_actor_discovered           name='Bioness Inc. (Bioventus)' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:10 [info     ] new_actor_discovered           name='Panasonic Corporation' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:10 [info     ] new_actor_discovered           name='RB3D SAS' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:16 [info     ] new_actor_discovered           name='Rehab-Robotics Co. Ltd.' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:16 [info     ] new_actor_discovered           name='Seismic Powered Clothing' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:16 [info     ] new_actor_discovered           name='Samsung (GEMS Hip)' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:34:16 [info     ] new_actor_discovered           name='Hypershell (Omega)' source=https://www.mordorintelligence.com/industry-reports/exoskeleton-market
+2026-05-26 21:36:48 [info     ] extraction_complete            actor_count=26 url=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name=ActiveLink source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name='Hyundai Motor Company' source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name=Gogoa source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name='Rehab Technologies IIT-INAIL' source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name='Svaya Robotics' source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name=Festool source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name="Arc'teryx" source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:48 [info     ] new_actor_discovered           name=Skip source=https://www.precedenceresearch.com/exoskeleton-market
+2026-05-26 21:36:53 [info     ] extraction_complete            actor_count=0 url=https://www.imarcgroup.com/exoskeleton-market
+2026-05-26 21:37:30 [info     ] extraction_complete            actor_count=2 url=https://exoskeletonreport.com/tag/medical-exoskeletons/
+2026-05-26 21:37:37 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/sarcos/
+2026-05-26 21:37:43 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/rewalk/
+2026-05-26 21:37:48 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/ottobock/
+2026-05-26 21:37:53 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/cyberdyne/
+2026-05-26 21:37:57 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/skelex/
+2026-05-26 21:38:04 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/laevo/
+2026-05-26 21:38:12 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/german-bionic/
+2026-05-26 21:38:18 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/atoun/
+2026-05-26 21:38:21 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/innophys/
+2026-05-26 21:38:26 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/cyberdyne-inc/
+2026-05-26 21:38:30 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/fourier-intelligence/
+2026-05-26 21:38:34 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/uls-robotics/
+2026-05-26 21:38:40 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/rewalk-robotics/
+2026-05-26 21:38:47 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/hyundai/
+2026-05-26 21:38:53 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/samsung/
+2026-05-26 21:38:58 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/lg/
+2026-05-26 21:39:02 [info     ] extraction_complete            actor_count=0 url=https://www.therobotreport.com/tag/india/
+2026-05-26 21:39:09 [info     ] extraction_complete            actor_count=0 url=https://www.wevolver.com/article/which-companies-are-the-top-exoskeleton-manufacturers
+2026-05-26 21:41:58 [info     ] extraction_complete            actor_count=22 url=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:41:58 [info     ] new_actor_discovered           name='ARMASTEC PTE. LTD' source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name='ActiveLink (Panasonic Corporation)' source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name=RoboCT source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name='REEV SAS' source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name=IUVO source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name=Sumbu source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] new_actor_discovered           name='OYMotion Technology' source=https://www.zionmarketresearch.com/report/exoskeleton-market
+2026-05-26 21:42:06 [info     ] discovery_iteration_done       iteration=1 new_actors=39 rate=0.582 total=106
+2026-05-26 21:42:06 [info     ] frontier_empty                 iteration=2
+2026-05-26 21:42:06 [info     ] discovery_complete             confirmed=59 iterations=2 total=106 unconfirmed=47
+2026-05-26 21:42:06 [info     ] state_saved                    actors_file=data/actors.json unconfirmed_file=data/unconfirmed.json

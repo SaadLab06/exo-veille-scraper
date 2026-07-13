@@ -1,0 +1,12 @@
+{
+  "run_id": "b48a92b7",
+  "started_at": "2026-05-26T10:20:38.457946",
+  "finished_at": "2026-05-26T10:20:38.546264",
+  "total_actors_confirmed": 2,
+  "total_actors_unconfirmed": 30,
+  "iterations": 2,
+  "total_cost_usd": 0.0,
+  "airtable_upserted": 0,
+  "errors": [],
+  "saturation_reached": false
+}

@@ -1,0 +1,282 @@
+{
+  "_note": "Expanded again 2026-05-26: added region-specific + segment + tag URLs targeting Asia, Europe, Korea, China, Japan. Goal: 100+ actors worldwide.",
+  "source_urls": [
+    "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+    "https://exoskeletonreport.com/",
+    "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+    "https://exoskeletonstore.com/",
+    "https://www.therobotreport.com/category/exoskeletons/",
+    "https://wearablerobotics.com/members/",
+    "https://exoskeletonreport.com/companies-list/",
+    "https://en.wikipedia.org/wiki/Category:Powered_exoskeletons",
+    "https://en.wikipedia.org/wiki/List_of_powered_exoskeletons",
+    "https://en.wikipedia.org/wiki/Exoskeleton_(human-augmented)",
+    "https://www.wevolver.com/article/the-top-exoskeleton-companies-leading-the-future-of-mobility",
+    "https://exoskeletonreport.com/2024/01/the-leading-exoskeleton-companies-in-2024/",
+    "https://exoskeletonreport.com/category/news/",
+    "https://exoskeletonreport.com/category/medical-exoskeletons-and-exosuits/",
+    "https://exoskeletonreport.com/category/industrial-exoskeletons-and-exosuits/",
+    "https://exoskeletonreport.com/category/military-and-defense-exoskeletons/",
+    "https://exoskeletonreport.com/category/consumer-exoskeletons-and-exosuits/",
+    "https://industrytoday.com/exoskeletons-the-rise-of-the-machine-augmented-worker/",
+    "https://www.bisresearch.com/industry-report/medical-exoskeleton-market.html",
+    "https://www.grandviewresearch.com/industry-analysis/exoskeleton-market",
+    "https://www.alliedmarketresearch.com/exoskeleton-market-A06478",
+    "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+    "https://www.therobotreport.com/tag/exoskeletons/",
+    "https://www.therobotreport.com/tag/wandercraft/",
+    "https://www.therobotreport.com/tag/ekso-bionics/",
+    "https://medicalexpo.com/medical-manufacturer/exoskeleton-1.html",
+    "https://www.fortunebusinessinsights.com/exoskeleton-market-103924",
+    "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+    "https://www.precedenceresearch.com/exoskeleton-market",
+    "https://www.researchandmarkets.com/reports/4622334/global-exoskeleton-market",
+    "https://www.imarcgroup.com/exoskeleton-market",
+    "https://exoskeletonreport.com/tag/medical-exoskeletons/",
+    "https://exoskeletonreport.com/tag/industrial-exoskeletons/",
+    "https://exoskeletonreport.com/tag/consumer-exoskeletons/",
+    "https://exoskeletonreport.com/tag/military-exoskeletons/",
+    "https://www.therobotreport.com/tag/sarcos/",
+    "https://www.therobotreport.com/tag/rewalk/",
+    "https://www.therobotreport.com/tag/ottobock/",
+    "https://www.therobotreport.com/tag/cyberdyne/",
+    "https://www.therobotreport.com/tag/skelex/",
+    "https://www.therobotreport.com/tag/laevo/",
+    "https://www.therobotreport.com/tag/german-bionic/",
+    "https://www.therobotreport.com/tag/atoun/",
+    "https://www.therobotreport.com/tag/innophys/",
+    "https://www.therobotreport.com/tag/cyberdyne-inc/",
+    "https://www.therobotreport.com/tag/fourier-intelligence/",
+    "https://www.therobotreport.com/tag/uls-robotics/",
+    "https://www.therobotreport.com/tag/rewalk-robotics/",
+    "https://www.therobotreport.com/tag/hyundai/",
+    "https://www.therobotreport.com/tag/samsung/",
+    "https://www.therobotreport.com/tag/lg/",
+    "https://www.therobotreport.com/tag/india/",
+    "https://www.wevolver.com/article/which-companies-are-the-top-exoskeleton-manufacturers",
+    "https://www.zionmarketresearch.com/report/exoskeleton-market",
+    "https://exoskeletonreport.com/wp/2024/",
+    "https://exoskeletonreport.com/wp/2025/"
+  ],
+  "known_actors": [
+    {
+      "name": "Ekso Bionics",
+      "country": "US",
+      "segments": [
+        "Médical",
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "ReWalk",
+      "country": "US",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "SuitX",
+      "country": "US",
+      "segments": [
+        "Médical",
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "Ottobock",
+      "country": "DE",
+      "segments": [
+        "Médical",
+        "Passif lombaire"
+      ]
+    },
+    {
+      "name": "Cyberdyne",
+      "country": "JP",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Sarcos",
+      "country": "US",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "German Bionic",
+      "country": "DE",
+      "segments": [
+        "Industriel B2B",
+        "Passif lombaire"
+      ]
+    },
+    {
+      "name": "Wandercraft",
+      "country": "FR",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Comau",
+      "country": "IT",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "Skelex",
+      "country": "NL",
+      "segments": [
+        "Industriel B2B",
+        "Passif lombaire"
+      ]
+    },
+    {
+      "name": "Laevo",
+      "country": "NL",
+      "segments": [
+        "Passif lombaire"
+      ]
+    },
+    {
+      "name": "Noonee",
+      "country": "CH",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "Lockheed Martin",
+      "country": "US",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "Parker Hannifin",
+      "country": "US",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Hyundai",
+      "country": "KR",
+      "segments": [
+        "Industriel B2B",
+        "Médical"
+      ]
+    },
+    {
+      "name": "Samsung",
+      "country": "KR",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Panasonic",
+      "country": "JP",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "Honda",
+      "country": "JP",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Toyota",
+      "country": "JP",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Fourier Intelligence",
+      "country": "CN",
+      "segments": [
+        "Médical",
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "ULS Robotics",
+      "country": "CN",
+      "segments": [
+        "Industriel B2B"
+      ]
+    },
+    {
+      "name": "ExoAtlet",
+      "country": "RU",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Indego",
+      "country": "US",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Rex Bionics",
+      "country": "NZ",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Hocoma",
+      "country": "CH",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Bionik Laboratories",
+      "country": "CA",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Myomo",
+      "country": "US",
+      "segments": [
+        "Médical"
+      ]
+    },
+    {
+      "name": "Bioservo",
+      "country": "SE",
+      "segments": [
+        "Industriel B2B",
+        "Médical"
+      ]
+    },
+    {
+      "name": "Exhauss",
+      "country": "FR",
+      "segments": [
+        "Industriel B2B",
+        "Passif lombaire"
+      ]
+    },
+    {
+      "name": "Mawashi",
+      "country": "CA",
+      "segments": [
+        "Industriel B2B"
+      ]
+    }
+  ]
+}

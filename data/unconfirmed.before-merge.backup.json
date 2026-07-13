@@ -1,0 +1,1333 @@
+[
+  {
+    "canonical_name": "Ekso Bionics",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "ReWalk",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+        "snippet": "ReWalk was developed by an Israeli company that created one of the world’s first FDA approved robotic exoskeletons for paralyzed patients.",
+        "extracted_at": "2026-05-26T10:58:07.317899"
+      }
+    ],
+    "confidence_score": 0.2,
+    "notes": ""
+  },
+  {
+    "canonical_name": "SuitX",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Ottobock",
+    "aliases": [],
+    "country": "DE",
+    "segments": [
+      "Médical",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Cyberdyne",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Sarcos",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "German Bionic",
+    "aliases": [],
+    "country": "DE",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Apogee German Bionic",
+        "extracted_at": "2026-05-26T10:56:55.691410"
+      }
+    ],
+    "confidence_score": 0.2,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Wandercraft",
+    "aliases": [],
+    "country": "FR",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Comau",
+    "aliases": [],
+    "country": "IT",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Skelex",
+    "aliases": [],
+    "country": "NL",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Skelex 360 Skelex",
+        "extracted_at": "2026-05-26T10:56:55.697719"
+      }
+    ],
+    "confidence_score": 0.2,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Laevo",
+    "aliases": [],
+    "country": "NL",
+    "segments": [
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Noonee",
+    "aliases": [],
+    "country": "CH",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Lockheed Martin",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Parker Hannifin",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Hyundai",
+    "aliases": [],
+    "country": "KR",
+    "segments": [
+      "Industriel B2B",
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Samsung",
+    "aliases": [],
+    "country": "KR",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Panasonic",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Honda",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Toyota",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Fourier Intelligence",
+    "aliases": [],
+    "country": "CN",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "ULS Robotics",
+    "aliases": [],
+    "country": "CN",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "ExoAtlet",
+    "aliases": [],
+    "country": "RU",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "ExoAtlet Parent Cosmo Robotics Completes IPO and Begins Trading on KOSDAQ",
+        "extracted_at": "2026-05-26T10:57:42.642623"
+      }
+    ],
+    "confidence_score": 0.2,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Indego",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Rex Bionics",
+    "aliases": [],
+    "country": "NZ",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Hocoma",
+    "aliases": [],
+    "country": "CH",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Bionik Laboratories",
+    "aliases": [],
+    "country": "CA",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Myomo",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Bioservo",
+    "aliases": [],
+    "country": "SE",
+    "segments": [
+      "Industriel B2B",
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Exhauss",
+    "aliases": [],
+    "country": "FR",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Mawashi",
+    "aliases": [],
+    "country": "CA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [],
+    "confidence_score": 0.0,
+    "notes": ""
+  },
+  {
+    "canonical_name": "ABLE Human Motion",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ABLE Exoskeleton ABLE Human Motion",
+        "extracted_at": "2026-05-26T10:56:55.687215"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Agade SRL",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Agadexo Lowback Agade SRL",
+        "extracted_at": "2026-05-26T10:56:55.687719"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Againer",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Againer Againer",
+        "extracted_at": "2026-05-26T10:56:55.688179"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Angel Robotics",
+    "aliases": [],
+    "country": "South Korea",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "angel KIT Angel Robotics",
+        "extracted_at": "2026-05-26T10:56:55.688599"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "AstroShell",
+    "aliases": [],
+    "country": null,
+    "segments": [],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Alpha 1 AstroShell",
+        "extracted_at": "2026-05-26T10:56:55.688991"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Bionic Power",
+    "aliases": [],
+    "country": "Canada",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Agilik Bionic Power",
+        "extracted_at": "2026-05-26T10:56:55.689705"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Buffalo Robot",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AIDER Buffalo Robot",
+        "extracted_at": "2026-05-26T10:56:55.690146"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Digity",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ARTUS Digity",
+        "extracted_at": "2026-05-26T10:56:55.690959"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "HeroWear",
+    "aliases": [],
+    "country": "United States",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Apex HeroWear",
+        "extracted_at": "2026-05-26T10:56:55.691714"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Humotech",
+    "aliases": [],
+    "country": "United States",
+    "segments": [],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "EXO-001 Humotech",
+        "extracted_at": "2026-05-26T10:56:55.692179"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Hypershell",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Hypershell X S Series Hypershell",
+        "extracted_at": "2026-05-26T10:56:55.692613"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Kenqing",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ant-A1 Kenqing",
+        "extracted_at": "2026-05-26T10:56:55.693649"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "KineteK",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ALEx KineteK",
+        "extracted_at": "2026-05-26T10:56:55.694616"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "NextStep Robotics",
+    "aliases": [],
+    "country": "United States",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AMBLE NextStep Robotics",
+        "extracted_at": "2026-05-26T10:56:55.695235"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "NX Robotic",
+    "aliases": [],
+    "country": "India",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "A3-Mini NX Robotic Rehabilitation",
+        "extracted_at": "2026-05-26T10:56:55.695765"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Proteso",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "MOVI Proteso",
+        "extracted_at": "2026-05-26T10:56:55.696261"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "RoboGolfPro",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "RoboGolfPro RoboGolfPro",
+        "extracted_at": "2026-05-26T10:56:55.696744"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "SEEPPO",
+    "aliases": [],
+    "country": "Slovakia",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ALoad Gravity SEEPPO",
+        "extracted_at": "2026-05-26T10:56:55.697224"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Technaid",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ankle-H3 Technaid",
+        "extracted_at": "2026-05-26T10:56:55.698081"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Tyromotion",
+    "aliases": [],
+    "country": "Austria",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AMADEO Tyromotion",
+        "extracted_at": "2026-05-26T10:56:55.698605"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Vigx",
+    "aliases": [],
+    "country": null,
+    "segments": [],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ant-A10 Vigx",
+        "extracted_at": "2026-05-26T10:56:55.699242"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Fourier Rehab",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "Fourier Rehab’s GReAT Summit 2026 Highlights Rehabilitation Robotics, ExoMotus M4 Updates, and New Global Partnerships",
+        "extracted_at": "2026-05-26T10:57:42.639731"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Ironhand",
+    "aliases": [],
+    "country": "Sweden",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonstore.com/",
+        "snippet": "Ironhand Soft Robotic Glove Powered Learn More Shop Now Exo-Cool Apparel",
+        "extracted_at": "2026-05-26T10:58:41.536705"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": ""
+  }
+]

@@ -1,0 +1,3713 @@
+[
+  {
+    "canonical_name": "Auxivo",
+    "aliases": [],
+    "country": "Switzerland",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Prolians",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "CarrySuit\nAuxivo\nDeltaSuit\nAuxivo\nEduExo Lite\nAuxivo\nEduExo Pro\nAuxivo\nLiftSuit\nAuxivo\nOmniSuit\nAuxivo",
+        "extracted_at": "2026-05-26T10:39:38.149783"
+      },
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "ExR Becomes an Auxivo Educational Exoskeleton Partner for EduExo Pro",
+        "extracted_at": "2026-05-26T10:40:25.301416"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Plusieurs revendeurs français proposent les exosquelettes Auxivo, notamment DEXIS (dexis.fr), Prolians, Hydralians (groupe Descours & Cabaud), ainsi que securama.fr et outilsdespros.fr, ce qui confirm | FR: Plusieurs sites français (prolians.fr, foussier.fr, outilsdespros.fr, securama.fr, dexis.fr, hydralians.fr) listent et vendent les exosquelettes Auxivo, confirmant la présence de distributeurs distinc"
+  },
+  {
+    "canonical_name": "Crimson Dynamics",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.c-dyn.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "CDYB-Fit\nCrimson Dynamics\nCDYS-S2\nCrimson Dynamics",
+        "extracted_at": "2026-05-26T10:39:38.149993"
+      },
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "Automated ads removed today thanks to: Visit Crimson Dynamics",
+        "extracted_at": "2026-05-26T10:40:25.301920"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: No evidence of a French distributor; the search returned no results, and general market knowledge does not indicate a known French distribution presence for Crimson Dynamics, an industrial exoskeleton | FR: Aucun distributeur ou revendeur français trouvé dans les résultats de recherche. L'entreprise semble principalement basée en Chine et aux États-Unis, sans présence commerciale identifiée en France."
+  },
+  {
+    "canonical_name": "Ekso Bionics",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.eksobionics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eksobionics/",
+      "instagram": "https://www.instagram.com/eksobionics/",
+      "youtube": null,
+      "twitter": "https://twitter.com/EksoBionics"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Medimex",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.689561"
+      },
+      {
+        "url": "https://www.therobotreport.com/tag/ekso-bionics/",
+        "snippet": "Ekso Bionics, the Richmond, Calif.-based developer of medical and industrial exoskeletons, today unveiled EksoNR, the next-generation version of its EksoGT.",
+        "extracted_at": "2026-05-26T14:20:10.923291"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Ekso Bionics provides advanced wearable powered exoskeletons for medical rehabilitation, along with industrial strength enhancement. Their portfolio, which includes the EksoNR for stroke or even spina",
+        "extracted_at": "2026-05-26T20:36:48.047202"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Ekso Bionics Holdings, Inc. make devices that are used in healthcare settings to help people recover from strokes or spinal cord injuries. Industrial systems, on the other hand, help workers perform r",
+        "extracted_at": "2026-05-26T20:41:58.391343"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Aucun résultat de recherche et aucune connaissance marché d'un distributeur ou revendeur français dédié pour Ekso Bionics. La société américaine dispose d'une filiale européenne (Ekso Bionics Europe G | FR: Plusieurs revendeurs français identifiés, notamment Medimex (medimex.fr) qui propose l'exosquelette EksoNR d'Ekso Bionics. Athlex (athlex.fr) distribue également les produits de la marque. Cela confir"
+  },
+  {
+    "canonical_name": "Wandercraft",
+    "aliases": [
+      "Wandercraft SAS"
+    ],
+    "country": "FR",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.wandercraft.eu",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wandercraft",
+      "instagram": "https://www.instagram.com/wandercraft.official",
+      "youtube": "https://www.youtube.com/channel/UCWmhQuUMF87d-vSrRe1-_9A",
+      "twitter": "https://x.com/WandercraftHQ"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Wandercraft (entité française)",
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/tag/exoskeletons/",
+        "snippet": "Wandercraft’s Atalante X robotic exoskeleton, which is already in use in rehabilitation centers worldwide, is being tested for ICU use.",
+        "extracted_at": "2026-05-26T14:19:37.344274"
+      },
+      {
+        "url": "https://www.therobotreport.com/tag/wandercraft/",
+        "snippet": "Wandercraft’s Atalante X robotic exoskeleton, which is already in use in rehabilitation centers worldwide, is being tested for ICU use.",
+        "extracted_at": "2026-05-26T14:19:46.733354"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In October 2023, in the United States, a commercial operation of the exoskeleton, mobility exoskeleton Atlante X, was launched by Wandercraft SAS, a mobility exoskeleton developer.",
+        "extracted_at": "2026-05-26T20:36:48.071778"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "the Atalante X exoskeleton from Wandercraft SAS will be sold in the US starting in October 2023. The solution is meant for folks who have trouble moving around.",
+        "extracted_at": "2026-05-26T20:42:06.661570"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Wandercraft is a French-origin brand — direct French market presence. | FR: Wandercraft is a French-origin brand — direct French market presence."
+  },
+  {
+    "canonical_name": "Comau",
+    "aliases": [],
+    "country": "IT",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.comau.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/comau",
+      "instagram": "https://www.instagram.com/comaugroup",
+      "youtube": "https://www.youtube.com/user/comau",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "COMAU FRANCE",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.690316"
+      },
+      {
+        "url": "https://www.therobotreport.com/tag/exoskeletons/",
+        "snippet": "Comau said its new MATE-XT exoskeleton is designed to be resistant to environmental conditions, is EWS-certified for reducing biomechanical risk, and can provide a demonstrable ROI.",
+        "extracted_at": "2026-05-26T14:19:37.345294"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Comau, an Italian industrial automation company, has a direct subsidiary in France (Comau France SAS) that handles sales and support for its products, including the MATE exoskeleton. This constitutes | FR: Comau dispose d'une filiale française, COMAU FRANCE SAS (SIREN 328705009), établie depuis 1983, avec des adresses commerciales à Guyancourt (78) et Castres (81). Cette entité assure la vente et le sup"
+  },
+  {
+    "canonical_name": "ExoAtlet",
+    "aliases": [],
+    "country": "RU",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://exoatlet.ru",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "ExoAtlet (Valbonne Sophia-Antipolis, France)",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "ExoAtlet Parent Cosmo Robotics Completes IPO and Begins Trading on KOSDAQ",
+        "extracted_at": "2026-05-26T10:57:42.642623"
+      },
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.694558"
+      },
+      {
+        "url": "https://exoskeletonreport.com/tag/medical-exoskeletons/",
+        "snippet": "ExoAtlet Parent Cosmo Robotics Completes IPO and Begins Trading on KOSDAQ... ExoAtlet Global S.A. has announced that its holding company, Cosmo Robotics Co., Ltd., completed its initial public offerin",
+        "extracted_at": "2026-05-26T20:37:30.873327"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucun résultat de recherche pour une distribution ou revendeur en France. La marque ExoAtlet est russe (site officiel en .ru), et aucun indice de présence sur le marché français n'a été trouvé. En l'a | FR: The official ExoAtlet website (exoatlet.lu/fr/distributeurs/) lists a distributor address at 930 Rte des Dolines, 06560 Valbonne Sophia-Antipolis, France, confirming a French distribution presence."
+  },
+  {
+    "canonical_name": "ABLE Human Motion",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.ablehumanmotion.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ablehumanmotion",
+      "instagram": "https://www.instagram.com/able_hm",
+      "youtube": "https://www.youtube.com/@ABLEHumanMotion",
+      "twitter": "https://twitter.com/AbleHumanMotion"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ABLE Exoskeleton ABLE Human Motion",
+        "extracted_at": "2026-05-26T10:56:55.687215"
+      },
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.692075"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "The ABLE Exoskeleton, a lightweight, low-cost device for hip and knee movement made by ABLE Human Motion, obtained CE Mark approval in April 2024.",
+        "extracted_at": "2026-05-26T20:42:06.652563"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucune mention d'un distributeur ou revendeur en France n'a été trouvée dans les résultats de recherche ni dans ma connaissance du marché. Le site officiel répertorie généralement les partenaires de d | FR: Le fabricant espagnol ABLE Human Motion est en phase d'expansion internationale et recherche activement des distributeurs en Europe (cf. post LinkedIn). Aucun distributeur ou partenaire officiel en Fr"
+  },
+  {
+    "canonical_name": "ReWalk",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Harmonie Médical Service",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+        "snippet": "ReWalk was developed by an Israeli company that created one of the world’s first FDA approved robotic exoskeletons for paralyzed patients.",
+        "extracted_at": "2026-05-26T10:58:07.317899"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: ReWalk a signé un accord de distribution avec Ottobock pour plusieurs pays européens, dont la France, ce qui permet la distribution de l'exosquelette ReWalk dans l'Hexagone via le réseau Ottobock Fran | FR: ReWalk Robotics a signé un accord de distribution exclusive en France avec Harmonie Médical Service en 2017, comme confirmé par plusieurs communiqués de presse et articles (PRNewswire, The Robot Repor"
+  },
+  {
+    "canonical_name": "SuitX",
+    "aliases": [
+      "Suit X"
+    ],
+    "country": "US",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": "https://suitx.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Würth Industrie France",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.056678"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.643328"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: SuitX (racheté par Ekso Bionics) commercialise ses exosquelettes industriels directement en Europe via sa filiale Ekso Bionics Europe GmbH en Allemagne, qui couvre la France. Aucun distributeur, reven | FR: Search results clearly show Würth Industrie France as a distributor for SuitX exoskeletons in France (e.g., contact page on L'Usine Nouvelle, LinkedIn posts). Additionally, the French site exosquelett"
+  },
+  {
+    "canonical_name": "Ottobock",
+    "aliases": [],
+    "country": "DE",
+    "segments": [
+      "Médical",
+      "Passif lombaire"
+    ],
+    "official_site": "https://www.ottobock.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/otto-bock",
+      "instagram": "https://www.instagram.com/ottobock_france",
+      "youtube": "https://www.youtube.com/@ottobock_france",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Ottobock France",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.689776"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Ottobock, a German medical technology group, maintains a direct French subsidiary (Ottobock France / Ottobock Healthcare France) serving as its local distributor and service provider, ensuring clear F | FR: Ottobock has a direct French subsidiary (Ottobock France, based in Les Ulis) that handles distribution, as evidenced by their official French website, local phone number, and network of care centers."
+  },
+  {
+    "canonical_name": "Cyberdyne",
+    "aliases": [
+      "CYBERDYNE Inc.",
+      "Cyberdyne, Inc.",
+      "Cyberdyne Inc."
+    ],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.cyberdyne.jp",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "SGH Healthcaring",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.690717"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Japanese policymakers widened coverage for Cyberdyne’s HAL in 2024 after data showed that robotic gait therapy shortened the average post-stroke hospital stay by 14 days.",
+        "extracted_at": "2026-05-26T20:34:09.982287"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.052080"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.644472"
+      }
+    ],
+    "confidence_score": 1.0,
+    "notes": "FR: Cyberdyne a établi sa propre filiale française (Cyberdyne France SAS) pour distribuer directement ses exosquelettes HAL sur le marché français. Il n’y a pas de distributeur tiers indépendant. | FR: Cyberdyne a un distributeur exclusif en France, SGH Healthcaring, pour son exosquelette médical HAL. Les résultats de recherche concernent une société informatique distincte sans lien avec le fabrican"
+  },
+  {
+    "canonical_name": "Sarcos",
+    "aliases": [
+      "SARCOS"
+    ],
+    "country": "US",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+        "snippet": "Between 2000 and 2020, there were several high-profile, full-body (or full-lower-body) powered exoskeletons developed to try to significantly increase human strength and performance. These included de",
+        "extracted_at": "2026-05-26T20:26:27.194123"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Sarcos Technology and Robotics Corporation provides a suite of advanced, powered, and even wearable industrial exoskeletons along with robotic systems designed to augment endurance, human strength, an",
+        "extracted_at": "2026-05-26T20:36:48.048391"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Sarcos a annoncé un partenariat stratégique avec le groupe industriel français Fives pour distribuer son exosquelette Guardian XO sur le marché européen, y compris en France. Fives agit comme distribu | FR: Aucun des résultats de recherche fournis ne concerne la marque d'exosquelettes Sarcos (exosquelettes industriels américains). Les résultats renvoient vers des entités distinctes : Spirax-Sarco (vannes"
+  },
+  {
+    "canonical_name": "German Bionic",
+    "aliases": [],
+    "country": "DE",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": "https://www.germanbionic.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/germanbionic",
+      "instagram": "https://www.instagram.com/germanbionic",
+      "youtube": "https://www.youtube.com/@GermanBionic",
+      "twitter": "https://x.com/germanbionic"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "German Bionic France",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Apogee German Bionic",
+        "extracted_at": "2026-05-26T10:56:55.691410"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "KULR Technology and German Bionic forged an exclusive North American pact for Apogee ULTRA distribution, birthing KULR AI & Robotics.",
+        "extracted_at": "2026-05-26T20:34:09.999047"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In May 2023, AI-powered wearable exoskeletons do the heavy lifting that endows superhuman strength. It was developed by German Bionic, an Augsburg-based startup.",
+        "extracted_at": "2026-05-26T20:36:48.073069"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.647374"
+      }
+    ],
+    "confidence_score": 1.0,
+    "notes": "FR: No French distributor found in web search or known from market knowledge. German Bionic likely sells directly or through international partners without a specific French reseller. | FR: German Bionic dispose d'un site en français, participe à des salons en France (Santexpo, Vivatech Paris) et mentionne un 'Senior Sales Manager chez German Bionic France', confirmant une filiale ou bur"
+  },
+  {
+    "canonical_name": "Skelex",
+    "aliases": [],
+    "country": "NL",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Hydralians",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Skelex 360 Skelex",
+        "extracted_at": "2026-05-26T10:56:55.697719"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: D'après mes connaissances, l'exosquelette passif lombaire Skelex (NL) est distribué en France par la société ErgoSanté, qui est un distributeur et fabricant français de solutions ergonomiques. Aucun r | FR: Skelex est commercialisé en France par plusieurs revendeurs (Hydralians, Setin, AUFA, Gobio, Catteau Borre, etc.), ce qui confirme une distribution active sur le marché français."
+  },
+  {
+    "canonical_name": "Noonee",
+    "aliases": [],
+    "country": "CH",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://noonee.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/noonee",
+      "instagram": "https://www.instagram.com/noonee_cc",
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "Shopify",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "GOBIO",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.062449"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucun résultat de recherche ni connaissance d’un distributeur, revendeur ou filiale française pour Noonee. Le siège est en Suisse et la marque commercialise ses exosquelettes principalement en direct | FR: Le site gobio-robot.com, une entreprise française spécialisée en robotique et exosquelettes, propose à la vente l'exosquelette Noonee IP14 ChairlessChair, indiquant un accord de distribution en France"
+  },
+  {
+    "canonical_name": "Parker Hannifin",
+    "aliases": [
+      "Parker Hannifin Corp"
+    ],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Parker Hannifin France SAS",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.693189"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Parker Hannifin entered the exoskeleton market via the development of Indego, a powered, wearable lower-limb exoskeleton programmed to help individuals with lower extremity weakness and paralysis walk",
+        "extracted_at": "2026-05-26T20:36:48.049526"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Parker Hannifin dispose de sa propre filiale française (Parker Hannifin France SAS) qui assure la distribution directe de ses produits, y compris pour le segment médical. Aucun distributeur indépendan | FR: Parker Hannifin France SAS est une filiale française de la société Parker Hannifin Corporation, assurant la commercialisation et la distribution de ses produits, y compris l'exosquelette médical Indeg"
+  },
+  {
+    "canonical_name": "Fourier Intelligence",
+    "aliases": [],
+    "country": "CN",
+    "segments": [
+      "Médical",
+      "Industriel B2B"
+    ],
+    "official_site": "https://fourierhealthtech.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Biometrics France",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Fourier Intelligence scaled its X2 lower-limb model to 500 units annually by localizing gearboxes in Shanghai, under-pricing Western equivalents by 30–40% and signaling a credible cost-disruption thre",
+        "extracted_at": "2026-05-26T20:34:09.995828"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In December 2023, the production version of the GR-1 humanoid robot was launched by Fourier Intelligence, a Singapore-based company. This company has been manufacturing rehabilitation devices and exos",
+        "extracted_at": "2026-05-26T20:36:48.074181"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Fourier Intelligence a conclu un partenariat de distribution avec l'entreprise française Proteor pour la commercialisation de ses exosquelettes en France, comme annoncé en 2021. | FR: Biometrics France est explicitement mentionnée comme distributeur des produits Fourier Rehab sur son site web et dans plusieurs publications LinkedIn, confirmant une distribution française."
+  },
+  {
+    "canonical_name": "Rex Bionics",
+    "aliases": [
+      "Rex Bionics Ltd.",
+      "Rex Bionics Plc."
+    ],
+    "country": "NZ",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.rexbionics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rex-bionics",
+      "instagram": null,
+      "youtube": "https://www.youtube.com/user/rexbionics",
+      "twitter": "https://twitter.com/rexbionicsnews"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.691836"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.055548"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.641472"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Aucune preuve de distributeur, revendeur ou filiale française trouvée dans les résultats de recherche ou sur le site officiel. La marque, originaire de Nouvelle-Zélande, concentre ses opérations en As | FR: Aucun distributeur français distinct trouvé dans les résultats. Les mentions 'Brand-Rex' et 'Rex Nordic' concernent des sociétés différentes. Le blog Maxon parle de la technologie mais sans indication"
+  },
+  {
+    "canonical_name": "Hocoma",
+    "aliases": [
+      "Hocoma AG"
+    ],
+    "country": "CH",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.hocoma.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hocoma-ag",
+      "instagram": "https://www.instagram.com/hocomamedical",
+      "youtube": "https://www.youtube.com/user/HocomaChannel",
+      "twitter": "https://twitter.com/hocoma"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Médimex",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.693676"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.060530"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:41:58.405749"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Hocoma, filiale du groupe DIH, est distribué en France par la filiale locale DIH France SAS. | FR: The Facebook post from Médimex France promoting Hocoma solutions strongly indicates a distribution partnership. Médimex is a recognized French medical equipment distributor with a history of offering "
+  },
+  {
+    "canonical_name": "Bionik Laboratories",
+    "aliases": [
+      "Bionik Laboratories Corp",
+      "BIONIK Laboratories Corp.",
+      "Bionik Laboratories Corp."
+    ],
+    "country": "CA",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://bioniklabs.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": "https://x.com/esportsinsider"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.693434"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.2 BIONIK Lab",
+        "extracted_at": "2026-05-26T20:34:10.008219"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.070648"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Bionik Laboratories a été acquis par la société française SSB Mobility SAS, qui distribue ses solutions de rééducation en France. | FR: Aucune mention d’un distributeur ou revendeur en France dans les résultats de recherche fournis. Les profils d’entreprise sont génériques et ne font référence à aucune présence commerciale française. "
+  },
+  {
+    "canonical_name": "Myomo",
+    "aliases": [
+      "Myomo Inc."
+    ],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://myomo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/myomo-inc",
+      "instagram": "https://www.instagram.com/myomoinc",
+      "youtube": "https://www.youtube.com/@myomo-inc",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Proteor",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.690515"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Myomo’s FDA-cleared MyoPro orthosis demonstrates that powered elbow-wrist assistance can be effectively integrated into daily living contexts, thereby expanding payers’ assessment of functional outcom",
+        "extracted_at": "2026-05-26T20:34:09.993171"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Myomo a établi un partenariat de distribution avec Proteor, une entreprise française spécialisée en orthopédie et prothèses, pour commercialiser son exosquelette MyoPro en France. | FR: Myomo, entreprise américaine, commercialise son exosquelette MyoPro en France via un accord de distribution avec la société française Proteor, spécialisée dans les dispositifs orthopédiques. Les résul"
+  },
+  {
+    "canonical_name": "Agade SRL",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://agade-exoskeletons.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/agade_exoskeletons",
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "pas de boutique",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Agadexo Lowback Agade SRL",
+        "extracted_at": "2026-05-26T10:56:55.687719"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Agade SRL est un fabricant italien d'exosquelettes industriels B2B. Aucune information trouvée sur un distributeur ou revendeur en France. La société semble opérer en direct ou via des partenaires loc | FR: Les résultats de recherche ne montrent aucun distributeur ou revendeur français pour Agade SRL. La seule société trouvée en France (AGADE à Carpentras) semble être une entité distincte sans lien avec "
+  },
+  {
+    "canonical_name": "Againer",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.againer.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Showroom Le 13",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Againer Againer",
+        "extracted_at": "2026-05-26T10:56:55.688179"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Againer est un fabricant français d'exosquelettes passifs basé en France. Il distribue ses produits directement en France, sans intermédiaire distributeur distinct. Aucun revendeur ou distributeur fra | FR: Showroom Le 13 est officiellement désigné comme l'agence commerciale en charge de la distribution de l'exosquelette Againer en France, Andorre et Belgique, selon le site showroomle13.com."
+  },
+  {
+    "canonical_name": "Angel Robotics",
+    "aliases": [],
+    "country": "South Korea",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.angel-robotics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": "https://www.youtube.com/channel/UCDnrv0HTudnLeIHqO0mScwg",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "angel KIT Angel Robotics",
+        "extracted_at": "2026-05-26T10:56:55.688599"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Angel Robotics, a South Korean medical exoskeleton manufacturer, has a European subsidiary based in Germany (Angel Robotics Europe GmbH) but no evidence of a dedicated French distributor, reseller, or | FR: Aucune mention d'un distributeur, revendeur ou filiale française n'a été trouvée dans les résultats de recherche ni sur le site officiel. La visite du directeur de l'investissement français suggère un"
+  },
+  {
+    "canonical_name": "AstroShell",
+    "aliases": [],
+    "country": null,
+    "segments": [],
+    "official_site": "https://astroshell.ai",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/astroshell_official",
+      "youtube": "https://www.youtube.com/@AstroShell_Official",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Alpha 1 AstroShell",
+        "extracted_at": "2026-05-26T10:56:55.688991"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: No search results were found for AstroShell distribution in France, and the brand does not appear in my general knowledge of the exoskeleton market. There is no evidence of a French distributor or loc | FR: Les résultats de recherche ne montrent aucun distributeur ou revendeur français pour la marque d'exosquelettes AstroShell. Le seul résultat pertinent (Amazon.fr) concerne un composant de refroidisseme"
+  },
+  {
+    "canonical_name": "Bionic Power",
+    "aliases": [],
+    "country": "Canada",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://bionicpower.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Thuasne Group",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Agilik Bionic Power",
+        "extracted_at": "2026-05-26T10:56:55.689705"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: No search results found for a French distributor, and from general knowledge Bionic Power primarily operates in North America with no known resellers in France. | FR: Bionic Power a annoncé en 2021 un partenariat de distribution européen avec le groupe médical français Thuasne pour l'orthèse Agilik, couvrant notamment la France."
+  },
+  {
+    "canonical_name": "Buffalo Robot",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.buffalorobot.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "pas de boutique",
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AIDER Buffalo Robot",
+        "extracted_at": "2026-05-26T10:56:55.690146"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucun résultat de recherche pour un distributeur en France, et aucune connaissance préalable d'une présence en France. Buffalo Robot, basé en Chine, dispose de quelques distributeurs internationaux, m | FR: LLM error: Connection error."
+  },
+  {
+    "canonical_name": "Digity",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.digity.de",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ARTUS Digity",
+        "extracted_at": "2026-05-26T10:56:55.690959"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucune preuve de distributeur français pour Digity. La marque allemande est peu connue en dehors de son marché domestique, et les recherches ne donnent aucun résultat pour une présence en France. L'ab | FR: Digity est une marque allemande d'exosquelettes industriels B2B. Aucun distributeur, revendeur ou filiale française n'a été identifié dans les résultats de recherche ni dans les informations disponibl"
+  },
+  {
+    "canonical_name": "HeroWear",
+    "aliases": [],
+    "country": "United States",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://herowearexo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/herowearexo",
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Apex HeroWear",
+        "extracted_at": "2026-05-26T10:56:55.691714"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "HeroWear secured USD 5 million Series A funding and partnered with Engage to accelerate Apex 2 exosuit rollouts.",
+        "extracted_at": "2026-05-26T20:34:09.997764"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucun distributeur français n'est mentionné sur le site officiel HeroWear (herowearexo.com) ou dans les résultats de recherche. La société est américaine et sa présence européenne semble limitée, avec | FR: LLM error: Request timed out."
+  },
+  {
+    "canonical_name": "Humotech",
+    "aliases": [],
+    "country": "United States",
+    "segments": [],
+    "official_site": "https://www.humotech.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/human-motion-technologies-llc",
+      "instagram": "https://www.instagram.com/humo_tech",
+      "youtube": "https://www.youtube.com/channel/UCRvgg3SWmXc9lOMnAf5J7pA",
+      "twitter": "https://twitter.com/humotech"
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "EXO-001 Humotech",
+        "extracted_at": "2026-05-26T10:56:55.692179"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Humotech is a US-based company that sells primarily directly to research and clinical customers. No evidence of a French distributor could be found in search results or from general knowledge. | FR: LLM error: Connection error."
+  },
+  {
+    "canonical_name": "Hypershell",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://www.hypershell.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/industries-hypershell-inc-",
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Hypershell X S Series Hypershell",
+        "extracted_at": "2026-05-26T10:56:55.692613"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.649379"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Hypershell is a Chinese exoskeleton startup that primarily sells direct-to-consumer via crowdfunding and its own website. There is no mention of a French distributor, reseller, or subsidiary on its of | FR: Aucune preuve de distributeur ou revendeur officiel en France n'a été trouvée. La marque chinoise Hypershell semble vendre directement via son site web et éventuellement des plateformes internationale"
+  },
+  {
+    "canonical_name": "Kenqing",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.kenqingkeji.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ant-A1 Kenqing",
+        "extracted_at": "2026-05-26T10:56:55.693649"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucune preuve de distribution en France. La marque chinoise Kenqing ne semble pas avoir de revendeur ou distributeur français dédié. | FR: Aucun résultat de recherche ne montre un distributeur ou revendeur français pour Kenqing. Le site officiel est chinois et le seul résultat pertinent (Eazy Walking) est une boutique en ligne internatio"
+  },
+  {
+    "canonical_name": "KineteK",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ALEx KineteK",
+        "extracted_at": "2026-05-26T10:56:55.694616"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Le fabricant italien KineteK distribue ses exosquelettes médicaux en France via la société Médimex, distributeur reconnu de matériel de rééducation. | FR: Kinetec (référencé sous la graphie « KineteK ») est une société française basée à Tournes (Ardennes) qui conçoit, fabrique et commercialise ses propres dispositifs médicaux. Elle dispose d’un site fra"
+  },
+  {
+    "canonical_name": "NextStep Robotics",
+    "aliases": [],
+    "country": "United States",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.nextsteprobo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": "https://www.youtube.com/channel/UCUmopl9fRbxoG2amyOuV6Wg",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AMBLE NextStep Robotics",
+        "extracted_at": "2026-05-26T10:56:55.695235"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: NextStep Robotics est une startup américaine développant une orthèse robotisée de cheville pour la rééducation post-AVC. Aucune information n'indique une présence commerciale ou un réseau de distribut | FR: Aucune preuve d'un distributeur ou revendeur en France pour NextStep Robotics. Les résultats de recherche ne mentionnent aucun partenariat local, le site officiel est centré sur les États-Unis, et la "
+  },
+  {
+    "canonical_name": "NX Robotic",
+    "aliases": [],
+    "country": "India",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.nxrehab.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "A3-Mini NX Robotic Rehabilitation",
+        "extracted_at": "2026-05-26T10:56:55.695765"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.2,
+    "notes": "FR: Aucune preuve de distributeur ou revendeur en France pour NX Robotic (entreprise indienne d'exosquelettes médicaux). Les recherches ciblées n'ont donné aucun résultat, et la marque semble avoir une pr | FR: Aucun élément dans les résultats de recherche ne correspond à la marque NX Robotic (exosquelette médical indien). Les résultats renvoient à Siemens NX, des distributeurs de robots industriels (ABB, Ku"
+  },
+  {
+    "canonical_name": "Proteso",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.proteso.it",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/proteso",
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "MOVI Proteso",
+        "extracted_at": "2026-05-26T10:56:55.696261"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Proteso est une entreprise française qui développe et commercialise ses propres exosquelettes industriels directement en France. Aucun distributeur séparé n'a été identifié, et les recherches n'ont do | FR: Aucun distributeur français identifié dans les résultats de recherche ni dans les connaissances de marché. Le site officiel ne mentionne pas de revendeur en France, et la marque semble distribuer dire"
+  },
+  {
+    "canonical_name": "RoboGolfPro",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://robogolfpro.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/robogolfpro",
+      "youtube": "https://www.youtube.com/@LoriHeller",
+      "twitter": "https://twitter.com/robogolfpro"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "RoboGolfPro RoboGolfPro",
+        "extracted_at": "2026-05-26T10:56:55.696744"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucune mention d'un distributeur ou revendeur français n'a été trouvée dans les résultats de recherche, et la notoriété de la marque RoboGolfPro ne suggère pas de présence établie en France via un rés | FR: Aucune preuve d'un distributeur ou revendeur français dédié n'a été trouvée dans les résultats de recherche. Le site officiel propose une page de localisations mondiales, mais aucun élément ne permet "
+  },
+  {
+    "canonical_name": "SEEPPO",
+    "aliases": [],
+    "country": "Slovakia",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "ALoad Gravity SEEPPO",
+        "extracted_at": "2026-05-26T10:56:55.697224"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucun résultat de recherche mentionnant un distributeur ou revendeur français pour SEEPPO. Basé sur la connaissance générale, SEEPPO est une marque slovaque présente en Europe mais sans entité ou rése | FR: Aucune preuve de distributeur ou revendeur SEEPPO en France dans les résultats de recherche ni dans les connaissances du marché. Le blog mentionne le produit mais sans lien commercial local. SEEPPO, d"
+  },
+  {
+    "canonical_name": "Technaid",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.technaid.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/technaid-s-l-",
+      "instagram": "https://www.instagram.com/technaid_company",
+      "youtube": "https://www.youtube.com/user/technaid",
+      "twitter": "https://twitter.com/technaid"
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ankle-H3 Technaid",
+        "extracted_at": "2026-05-26T10:56:55.698081"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Technaid a signé un accord de distribution avec Bastide Le Confort Médical pour son exosquelette médical Exo-H2 en France. Bastide est un distributeur français reconnu de matériel médical et d'exosque | FR: Aucun distributeur, revendeur ou filiale française trouvé dans les résultats de recherche ni sur le site officiel de Technaid. Les recherches spécifiques 'Technaid distributeur France' et 'Technaid Fr"
+  },
+  {
+    "canonical_name": "Tyromotion",
+    "aliases": [],
+    "country": "Austria",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://tyromotion.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tyromotion-gmbh",
+      "instagram": "https://www.instagram.com/tyromotion_official",
+      "youtube": "https://www.youtube.com/user/TyromotionGmbH",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Elite Médicale Promokiné",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "AMADEO Tyromotion",
+        "extracted_at": "2026-05-26T10:56:55.698605"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Tyromotion fait partie du groupe DIH International, qui possède une filiale française (DIH Holding France SAS) assurant la distribution de ses marques, dont Tyromotion, en France. | FR: Les publications LinkedIn et Facebook mentionnent Elite Médicale Promokiné comme 'partenaire officiel Tyromotion France', et le site elitemedicale.fr commercialise les produits Tyromotion, confirmant "
+  },
+  {
+    "canonical_name": "Vigx",
+    "aliases": [],
+    "country": null,
+    "segments": [],
+    "official_site": "https://www.vigx.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "Ant-A10 Vigx",
+        "extracted_at": "2026-05-26T10:56:55.699242"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucune information trouvée sur une distribution française pour la marque Vigx. Les recherches ciblées n'ont donné aucun résultat, et la marque n'apparaît pas dans les réseaux de distribution d'exosque | FR: Aucun distributeur, revendeur ou filiale française trouvé pour Vigx. Les résultats de recherche sont non pertinents, et la marque semble pratiquer la vente directe en ligne sans intermédiaire local id"
+  },
+  {
+    "canonical_name": "Fourier Rehab",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.fftai.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": "https://www.youtube.com/@FourierIntelligence-Robotics",
+      "twitter": "https://x.com/FourierRobots"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Biometrics France",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "Fourier Rehab’s GReAT Summit 2026 Highlights Rehabilitation Robotics, ExoMotus M4 Updates, and New Global Partnerships",
+        "extracted_at": "2026-05-26T10:57:42.639731"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://exoskeletonreport.com/tag/medical-exoskeletons/",
+        "snippet": "Fourier Rehab held the Global Rehabilitation & Assistive Technology Network (GReAT) Summit 2026 from May 13 to 15 at Fourier Shanghai Headquarters...",
+        "extracted_at": "2026-05-26T20:37:30.871273"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucun résultat de recherche n'a indiqué la présence d'un distributeur, revendeur ou filiale en France pour Fourier Rehab. D'après ma connaissance générale, Fourier Rehab commercialise ses exosquelette | FR: Le site français biometrics.fr présente Fourier Rehab comme une marque de son portefeuille, indiquant que Biometrics France est distributeur/répartiteur des solutions de rééducation robotisées Fourier"
+  },
+  {
+    "canonical_name": "Ironhand",
+    "aliases": [],
+    "country": "Sweden",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://ironhand.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "GOBIO (Europe Technologies)",
+    "sources": [
+      {
+        "url": "https://exoskeletonstore.com/",
+        "snippet": "Ironhand Soft Robotic Glove Powered Learn More Shop Now Exo-Cool Apparel",
+        "extracted_at": "2026-05-26T10:58:41.536705"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Techni-Mesure is the official distributor for Ironhand in France, offering the industrial exoskeleton through their ergonomic solutions catalog. | FR: Bioservo a conclu un accord de distribution exclusif avec GOBIO pour la vente de l'Ironhand en France, comme en témoigne une annonce sur le site de GOBIO. De plus, d'autres distributeurs français comm"
+  },
+  {
+    "canonical_name": "General Electric",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.ge.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Bis-electric",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Powered_exoskeleton",
+        "snippet": "In the 1960s, another exoskeleton called the Hardiman gained notoriety due to its level of sophistication, though it was not commercialized. It was co-developed by General Electric and the US Armed Fo",
+        "extracted_at": "2026-05-26T14:15:19.798418"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Plusieurs distributeurs français, comme Bis-electric (spécialiste en matériel électrique) et Raptor Supplies, commercialisent les produits General Electric, confirmant une distribution en France."
+  },
+  {
+    "canonical_name": "DIH Medical",
+    "aliases": [],
+    "country": "Switzerland",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.dih.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dih-technology",
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Hocoma France (bureau français de DIH Medical)",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.689981"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:41:58.392612"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: DIH Medical, en tant que maison mère de Hocoma, dispose d'une présence directe en France via le bureau Hocoma France, assurant la distribution et le service local. Les résultats de recherche mentionne"
+  },
+  {
+    "canonical_name": "Lifeward Ltd.",
+    "aliases": [
+      "Lifeward"
+    ],
+    "country": "Israel",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.690922"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Ekso Bionics’ 2024 merger with Lifeward united industrial and rehab portfolios.",
+        "extracted_at": "2026-05-26T20:34:16.635975"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.648417"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Aucune indication d'un distributeur ou revendeur français dans les résultats de recherche. La page « International Distributors » ne mentionne pas de partenaire spécifique pour la France, et l'approba"
+  },
+  {
+    "canonical_name": "Hyundai Motor Group Robotics LAB",
+    "aliases": [],
+    "country": "South Korea",
+    "segments": [],
+    "official_site": "https://robotics.hyundai.com/en",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.691252"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucune mention d'un distributeur, revendeur ou filiale en France n'a été trouvée dans les résultats de recherche ni dans les informations générales sur le Robotics LAB de Hyundai Motor Group. La comme"
+  },
+  {
+    "canonical_name": "B-Temia",
+    "aliases": [
+      "B-Temia Inc."
+    ],
+    "country": "Canada",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.b-temia.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "MediMex",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.691544"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.1 B-Temia In",
+        "extracted_at": "2026-05-26T20:34:10.006455"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.069058"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: The official website of B-Temia lists 'MediMex - France' with a full address in Sainte-Foy-Lès-Lyon, France, as a business entity/partnership, clearly indicating a distributor for the French market."
+  },
+  {
+    "canonical_name": "Laevo Exoskeletons",
+    "aliases": [],
+    "country": "Netherlands",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.laevo-exoskeletons.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/laevo",
+      "instagram": "https://www.instagram.com/laevo_bv/",
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.692298"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Les résultats de recherche ne montrent aucun distributeur ou revendeur français pour Laevo Exoskeletons. La page 'ourdistributors' du site officiel mentionne des distributeurs mondiaux sans indiquer d"
+  },
+  {
+    "canonical_name": "German Bionic Systems GmbH",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.germanbionic.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/germanbionic",
+      "instagram": "https://www.instagram.com/germanbionic",
+      "youtube": "https://www.youtube.com/@GermanBionic",
+      "twitter": "https://x.com/germanbionic"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.692607"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Aucun distributeur français explicite n'est mentionné dans les résultats de recherche. Le site officiel en français et les annuaires B2B listent l'entreprise mais sans référence à un réseau de distrib"
+  },
+  {
+    "canonical_name": "Levitate Technologies, Inc.",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Key Players Ekso Bionics (US), Ottobock (Germany), DIH Medical (Switzerland), Comau (Italy), Myomo Inc. (US), CYBERDYNE Inc. (Japan), Lifeward Ltd. (Israel), Hyundai Motor Group Robotics LAB (Sout",
+        "extracted_at": "2026-05-26T14:19:06.692896"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.063565"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucune mention de distributeur ou revendeur en France dans les résultats de recherche. Les résultats sont génériques (profils d'entreprise, données financières, etc.) sans indication d'une présence fr"
+  },
+  {
+    "canonical_name": "Wearable Robotics SRL",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://wearable-robotics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.693929"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.19 Wearable ",
+        "extracted_at": "2026-05-26T20:34:16.631116"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Les résultats de recherche ne montrent aucune mention d'un distributeur ou revendeur en France. L'entreprise italienne semble être de taille modeste et vendre directement ou via des plateformes intern"
+  },
+  {
+    "canonical_name": "Gogoa Mobility Robots SL",
+    "aliases": [
+      "Gogoa Mobility Robots"
+    ],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.gogoa.eu",
+    "products_page": null,
+    "social": {
+      "linkedin": "http://linkedin.com/company/gogoa-exoesqueletos",
+      "instagram": "https://www.instagram.com/gogoa.eu",
+      "youtube": "https://www.youtube.com/@gogoa-exoesqueltos",
+      "twitter": "https://x.com/GogoaRobots"
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada), Rex Bionics Ltd. (",
+        "extracted_at": "2026-05-26T14:19:06.694255"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.8 Gogoa Mobi",
+        "extracted_at": "2026-05-26T20:34:10.011602"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: Aucune preuve d'un distributeur, revendeur ou filiale française n'a été trouvée dans les résultats de recherche ni sur le site officiel. La marque espagnole ne semble pas avoir de réseau de distributi"
+  },
+  {
+    "canonical_name": "Sarcos Robotics",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.sarcosrobotics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Sarcos Robotics France",
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/tag/exoskeletons/",
+        "snippet": "Sarcos Robotics, which has been bringing its Guardian XO industrial exoskeleton to market, has raised $40 million and added members to its board of directors.",
+        "extracted_at": "2026-05-26T14:19:37.344551"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Un profil LinkedIn d'Anna Tribout indique qu'elle participe au développement commercial de 'Sarcos Robotics France', ce qui suggère l'existence d'une filiale locale ou d'une entité dédiée en France po"
+  },
+  {
+    "canonical_name": "ReWalk Robotics",
+    "aliases": [
+      "ReWalk Robotics Ltd."
+    ],
+    "country": "Israel",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.rewalkrobotic.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": "https://www.youtube.com/channel/UCL2we71xaOXcoNsYaut9vzw",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Harmonie Médical Service",
+    "sources": [
+      {
+        "url": "https://www.therobotreport.com/tag/exoskeletons/",
+        "snippet": "The COVID-19 pandemic has brought attention to the need for innovative systems for stroke rehabilitation, said ReWalk Robotics, which donated a ReStore exo-suit to Brooks Rehabilitation.",
+        "extracted_at": "2026-05-26T14:19:37.344956"
+      },
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Key players in this market are Ekso Bionics Holdings, Inc. (US), ReWalk Robotics Ltd. (Israel), Parker Hannifin Corp (US), CYBERDYNE Inc. (Japan), Bionik Laboratories Corp (Canada)",
+        "extracted_at": "2026-05-26T20:31:20.143866"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "ReWalk Personal-6.0 demonstrates that wheelchair users can navigate residential layouts and perform standing transfers, thereby reducing the demand for at-home nursing visits and strengthening payers’",
+        "extracted_at": "2026-05-26T20:34:09.992181"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Health benefits by using the exoskeleton of ReWalk Robotics Studies and user surveys have shown that regular exoskeleton-assisted walking programs result in a range of health advantages for people who",
+        "extracted_at": "2026-05-26T20:36:48.053361"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "ReWalk Robotics Ltd. and Ekso Bionics Holdings, Inc. are two companies that make medical-grade devices to help patients with spinal cord injuries and mobility problems after a stroke.",
+        "extracted_at": "2026-05-26T20:42:06.646298"
+      }
+    ],
+    "confidence_score": 1.0,
+    "notes": "FR: De multiples sources (communiqués de presse, articles) confirment un accord de distribution exclusive avec Harmonie Médical Service en France depuis 2017."
+  },
+  {
+    "canonical_name": "Lockheed Martin Corporation",
+    "aliases": [],
+    "country": "US",
+    "segments": [],
+    "official_site": "https://www.lockheedmartin.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lockheed-martin",
+      "instagram": "http://instagram.com/lockheedmartin",
+      "youtube": "http://www.youtube.com/user/LockheedMartinVideos",
+      "twitter": "http://twitter.com/lockheedmartin"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Elbit Systems Ltd. (Israel), Lockheed Martin Corporation (US), Northrop Grumman (US), Rheinmetall AG (Germany), and QinetiQ (UK).",
+        "extracted_at": "2026-05-26T20:31:20.151417"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Lockheed Martin’s ONYX reduces the metabolic cost of carrying a 60 kg load by 30%, earning a USD 6.9 million contract that validates the use case for infantry patrols.",
+        "extracted_at": "2026-05-26T20:34:09.991162"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.058232"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:41:58.398637"
+      }
+    ],
+    "confidence_score": 0.8,
+    "notes": "FR: Lockheed Martin Corporation développe des exosquelettes militaires (comme le HULC ou ONYX) destinés principalement aux forces armées. La distribution de ces produits se fait généralement en direct ave"
+  },
+  {
+    "canonical_name": "Ottobock SE & Co. KGaA",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://corporate.ottobock.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/otto-bock",
+      "instagram": "https://www.instagram.com/ottobock",
+      "youtube": "https://www.youtube.com/user/ottobock",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Ottobock France",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Exoskeleton Industry Leaders: CYBERDYNE Inc., Ekso Bionics Holdings Inc., Ottobock SE & Co. KGaA, Parker Hannifin Corporation, Sarcos Technology & Robotics Corporation",
+        "extracted_at": "2026-05-26T20:34:09.984868"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In April 2022, the new and improved Shoulder upper body exoskeleton named ‘Ottobock Shoulder' was launched by Ottobock, a German manufacturer. These exoskeletons are available on the company's website",
+        "extracted_at": "2026-05-26T20:36:48.061609"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: La société allemande Ottobock dispose d'une filiale française, OTTO BOCK FRANCE, située à Les Ulis (Île-de-France), qui assure la distribution et les services sur le marché français. Le site officiel "
+  },
+  {
+    "canonical_name": "RB3D SAS",
+    "aliases": [
+      "RB3D"
+    ],
+    "country": "France",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.rb3d.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rb3d-/",
+      "instagram": null,
+      "youtube": "https://www.youtube.com/channel/UCbH_F1K7erqZoRyCeiMtv3w",
+      "twitter": "https://x.com/RB_3D"
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "RB3D SAS (entité française)",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.14 RB3D SAS",
+        "extracted_at": "2026-05-26T20:34:10.014315"
+      },
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "the French army is testing exoskeletons in its logistics units, specifically models from RB3D and German Bionic, under military supervision in Bourges.",
+        "extracted_at": "2026-05-26T20:36:48.054420"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.645588"
+      }
+    ],
+    "confidence_score": 0.6000000000000001,
+    "notes": "FR: RB3D SAS is a French-origin brand — direct French market presence."
+  },
+  {
+    "canonical_name": "Skip",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://www.skipwithjoy.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/skipwithjoy",
+      "instagram": "https://www.instagram.com/skip_with_joy",
+      "youtube": "https://www.youtube.com/@Skip_With_Joy",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In July 2024, $5000 exoskeleton hiking pants inspired by mountain goats were launched by Arc'teryx and Skip.",
+        "extracted_at": "2026-05-26T20:36:48.086652"
+      },
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Arc'teryx and Skip worked together to make the world's first powered pants, which are a wearable exoskeleton that helps people move better by providing powered support.",
+        "extracted_at": "2026-05-26T20:42:06.660324"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": "FR: Skip (exosquelette de randonnée MO/GO) est une startup américaine issue de Google X. Le site officiel skipwithjoy.com propose la vente directe en ligne, sans mention d’un distributeur ou revendeur loc"
+  },
+  {
+    "canonical_name": "Laevo",
+    "aliases": [],
+    "country": "NL",
+    "segments": [
+      "Passif lombaire"
+    ],
+    "official_site": "https://www.laevo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/atomdotcom",
+      "instagram": "https://www.instagram.com/workwithatom",
+      "youtube": "https://www.youtube.com/@atomdotcom",
+      "twitter": "https://x.com/atomhq"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "LaevoFrance",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Ergosanté, entreprise française spécialisée dans les solutions ergonomiques, distribue l'exosquelette Laevo en France. Ce partenariat est mentionné sur le site d'Ergosanté, ce qui confirme une présenc | FR: Le site madein-france.info mentionne explicitement 'LaevoFrance' comme un acteur actif sur le marché français, spécialisé dans la distribution et l'adaptation de modèles étrangers, ce qui indique une "
+  },
+  {
+    "canonical_name": "Lockheed Martin",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.lockheedmartin.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lockheed-martin",
+      "instagram": "http://instagram.com/lockheedmartin",
+      "youtube": "http://www.youtube.com/user/LockheedMartinVideos",
+      "twitter": "http://twitter.com/lockheedmartin"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Lockheed Martin is a major US defense contractor with an industrial exoskeleton (FORTIS). Despite its international presence, there are no search results indicating a French distributor, reseller, or | FR: Aucun revendeur ou distributeur français d'exosquelettes Lockheed Martin n'a été identifié. Les résultats de recherche mentionnent des entités immobilières (SCI LOCKHEED) et un établissement secondair"
+  },
+  {
+    "canonical_name": "Hyundai",
+    "aliases": [],
+    "country": "KR",
+    "segments": [
+      "Industriel B2B",
+      "Médical"
+    ],
+    "official_site": "https://www.hyundaimotorgroup.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hyundai-motor-group",
+      "instagram": "https://www.instagram.com/hyundaimotorgroup.official",
+      "youtube": "https://www.youtube.com/c/HyundaiMotorGroup",
+      "twitter": "https://www.twitter.com/hmgnewsroom"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Hyundai est un grand groupe industriel coréen avec une forte présence internationale, mais il n'y a pas d'évidence d'un distributeur ou revendeur dédié aux exosquelettes en France. La branche robotiqu | FR: Les résultats de recherche concernent exclusivement le réseau de distribution automobile (concessionnaires et garages Hyundai), sans aucune mention de distributeurs d'exosquelettes en France. Compte t"
+  },
+  {
+    "canonical_name": "Samsung",
+    "aliases": [],
+    "country": "KR",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.samsung.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/samsung-electronics-mena",
+      "instagram": "http://instagram.com/samsungtunisie",
+      "youtube": "https://www.youtube.com/user/SamsungMorocco",
+      "twitter": "https://x.com/samsung_libya"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Samsung Electronics France",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Samsung does not appear to have a dedicated French distributor for medical exoskeletons; the brand's exoskeleton products are not commercially established in the medical segment in France, and no evid | FR: Samsung Electronics France, headquartered in Saint-Ouen-sur-Seine, is the official French subsidiary of Samsung. It directly imports and distributes Samsung products within France, including medical e"
+  },
+  {
+    "canonical_name": "Panasonic",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Panasonic France (succursale de Panasonic Marketing Europe GmbH)",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Panasonic dispose d'une filiale française, Panasonic France SAS, qui distribue ses produits industriels, y compris les exosquelettes professionnels, directement sur le marché français. | FR: Panasonic dispose d'une filiale locale en France, Panasonic France (établie à Gennevilliers), qui agit comme entité de distribution pour ses solutions industrielles B2B, y compris les exosquelettes de"
+  },
+  {
+    "canonical_name": "Honda",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.honda.co.jp",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Honda dispose d'une filiale française, Honda Motor Europe (France), qui distribue le dispositif d'assistance à la marche (Walking Assist Device) sur le marché médical français, comme en témoignent plu | FR: Les résultats de recherche concernent exclusivement les réseaux de concessionnaires automobiles et motos Honda en France. Aucune mention d'un distributeur ou revendeur pour l'exosquelette médical Hond"
+  },
+  {
+    "canonical_name": "Toyota",
+    "aliases": [],
+    "country": "JP",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.toyota.co.jp",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Toyota is primarily an automotive manufacturer. While they have developed a medical exoskeleton (Welwalk WW-1000) for rehabilitation, commercial distribution appears limited to Japan and select partne | FR: Les résultats de recherche ne montrent que des concessionnaires automobiles Toyota en France, aucun distributeur ni revendeur pour un exosquelette médical. La marque Toyota, bien que présente en Franc"
+  },
+  {
+    "canonical_name": "ULS Robotics",
+    "aliases": [],
+    "country": "CN",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://ulsrobotics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "Shopify",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Aucun résultat de recherche pour un distributeur ou revendeur en France. La marque ULS Robotics, d'origine chinoise, semble se concentrer sur la vente directe ou des partenariats non spécifiques à la | FR: Aucune mention d'un distributeur ou revendeur français pour ULS Robotics dans les résultats de recherche. La marque est chinoise et semble se concentrer sur d'autres marchés."
+  },
+  {
+    "canonical_name": "Indego",
+    "aliases": [],
+    "country": "US",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.indego.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eksobionics/",
+      "instagram": "https://www.instagram.com/eksobionics/",
+      "youtube": null,
+      "twitter": "https://twitter.com/EksoBionics"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Medimex",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Aucun résultat de recherche pour un distributeur ou revendeur en France. Indego, aujourd'hui intégré à Ekso Bionics, est commercialisé en Europe via le bureau Ekso situé en Allemagne, sans qu'un distr | FR: Indego, a medical exoskeleton brand originally from Parker Hannifin (US), was acquired by Ekso Bionics in 2020. Ekso Bionics has an established distribution network in Europe. In France, the exoskelet"
+  },
+  {
+    "canonical_name": "Bioservo",
+    "aliases": [],
+    "country": "SE",
+    "segments": [
+      "Industriel B2B",
+      "Médical"
+    ],
+    "official_site": "https://www.bioservo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bioservo-technologies",
+      "instagram": "https://www.instagram.com/bioservo_international",
+      "youtube": "https://www.youtube.com/channel/UCfNBUAD3eJ9LIbebESDAxFg",
+      "twitter": "https://twitter.com/bioservo"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "GOBIO (Ironhand) / Ergo Diffusion (Carbonhand)",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Aucun résultat de recherche n'indique un distributeur français pour Bioservo. Le site officiel suédois ne mentionne pas de revendeur en France, et la connaissance du marché européen ne rapporte pas de | FR: Des accords de distribution distincts ont été signés par Bioservo pour le marché français : GOBIO (groupe EUROPE TECHNOLOGIES) pour l'Ironhand® et Ergo Diffusion pour le Carbonhand®."
+  },
+  {
+    "canonical_name": "Exhauss",
+    "aliases": [],
+    "country": "FR",
+    "segments": [
+      "Industriel B2B",
+      "Passif lombaire"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Exhauss (entité française)",
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Exhauss is a French-origin brand — direct French market presence. | FR: Exhauss is a French-origin brand — direct French market presence."
+  },
+  {
+    "canonical_name": "Mawashi",
+    "aliases": [],
+    "country": "CA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://mawashi.net",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mawashi-science-technology",
+      "instagram": "https://www.instagram.com/mawashi.exo",
+      "youtube": "https://www.youtube.com/@MawashiScienceTechnology/videos",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://veille-exo/manual-curation",
+        "snippet": "Manually curated as pre-vetted brand",
+        "extracted_at": "2026-05-26T15:30:00"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.0,
+    "notes": "FR: Aucun résultat de recherche et aucune trace d'un distributeur ou revendeur français dans les données disponibles. Mawashi, bien que présent à l'international, ne semble pas avoir de réseau de distribu | FR: Les résultats de recherche concernent exclusivement une marque d'e-liquide homonyme, sans aucun lien avec l'entreprise canadienne Mawashi (exosquelettes). Par ailleurs, d'après mes connaissances, Mawa"
+  },
+  {
+    "canonical_name": "NX Robotic Rehabilitation",
+    "aliases": [],
+    "country": null,
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.nxrehab.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "NXNEURO",
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "A3-Mini\nNX Robotic Rehabilitation\nA6-m2\nNX Robotic",
+        "extracted_at": "2026-05-26T20:25:02.872151"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Une entité française nommée NXNEURO, sise à Nîmes, est enregistrée comme fabricant de matériel médical (SIREN 918704024) et semble être la filiale/distributeur local de NX Robotic Rehabilitation. La p"
+  },
+  {
+    "canonical_name": "Elbit Systems Ltd.",
+    "aliases": [],
+    "country": "Israel",
+    "segments": [],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Elbit Systems France S.A.S.",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The key players are Elbit Systems Ltd. (Israel), Lockheed Martin Corporation (US), Northrop Grumman (US), Rheinmetall AG (Germany), and QinetiQ (UK).",
+        "extracted_at": "2026-05-26T20:31:20.150293"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Elbit Systems Ltd. has a direct subsidiary in France, Elbit Systems France S.A.S., which operates as its local distributor and representative in the French market. This entity handles sales and suppor"
+  },
+  {
+    "canonical_name": "Northrop Grumman",
+    "aliases": [],
+    "country": "US",
+    "segments": [],
+    "official_site": "https://www.northropgrumman.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/northrop-grumman-corporation",
+      "instagram": "https://www.instagram.com/northropgrumman/",
+      "youtube": "https://www.youtube.com/channel/UCiTTe3mBodoZVGVhQDpEFjg",
+      "twitter": "https://twitter.com/northropgrumman"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Northrop Grumman International Services Company",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Lockheed Martin Corporation (US), Northrop Grumman (US), Rheinmetall AG (Germany), and QinetiQ (UK).",
+        "extracted_at": "2026-05-26T20:31:20.152526"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Northrop Grumman dispose de filiales enregistrées en France, notamment Northrop Grumman International Services Company à Blagnac (SIRET, adresse confirmée) et Northrop Grumman Park Air System AS à Mou"
+  },
+  {
+    "canonical_name": "Rheinmetall AG",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [],
+    "official_site": "https://www.rheinmetall.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Rheinmetall Electronics France SAS",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Northrop Grumman (US), Rheinmetall AG (Germany), and QinetiQ (UK).",
+        "extracted_at": "2026-05-26T20:31:20.153658"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Rheinmetall AG dispose de plusieurs filiales françaises (Rheinmetall Electronics France SAS, Pierburg Pump Technology France SARL) assurant la distribution et la commercialisation de ses produits en F"
+  },
+  {
+    "canonical_name": "QinetiQ",
+    "aliases": [],
+    "country": "UK",
+    "segments": [],
+    "official_site": "https://www.qinetiq.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "http://www.linkedin.com/company/qinetiq_2",
+      "instagram": "https://www.instagram.com/qinetiqgroup",
+      "youtube": null,
+      "twitter": "https://twitter.com/QinetiQ"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Rheinmetall AG (Germany), and QinetiQ (UK).",
+        "extracted_at": "2026-05-26T20:31:20.154523"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Aucun distributeur ou revendeur français identifié dans les résultats de recherche. L'entreprise britannique QinetiQ possède probablement une filiale ou un bureau en France pour assurer ses ventes dir"
+  },
+  {
+    "canonical_name": "BAE Systems PLC",
+    "aliases": [],
+    "country": "UK",
+    "segments": [],
+    "official_site": "https://www.baesystems.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "pas de boutique",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "The Major players BAE Systems PLC (UK), Elbit Systems Ltd. (Israel), Rheinmetall AG (Germany), Thales Group (France), Saab AB (Sweden)",
+        "extracted_at": "2026-05-26T20:31:20.155556"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Aucune preuve de distribution d'exosquelette en France. La filiale française identifiée (BAE Systems Applied Intelligence France SAS) est spécialisée dans l'intelligence et la cybersécurité, pas dans "
+  },
+  {
+    "canonical_name": "Thales Group",
+    "aliases": [],
+    "country": "France",
+    "segments": [],
+    "official_site": "https://www.thalesgroup.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Thales Group (entité française)",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "BAE Systems PLC (UK), Elbit Systems Ltd. (Israel), Rheinmetall AG (Germany), Thales Group (France), Saab AB (Sweden)",
+        "extracted_at": "2026-05-26T20:31:20.156980"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Thales Group is a French-origin brand — direct French market presence."
+  },
+  {
+    "canonical_name": "Saab AB",
+    "aliases": [],
+    "country": "Sweden",
+    "segments": [],
+    "official_site": "https://www.saab.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/saab",
+      "instagram": "https://www.instagram.com/saab",
+      "youtube": "https://www.youtube.com/user/SaabGroup",
+      "twitter": "https://twitter.com/saab"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Rheinmetall AG (Germany), Thales Group (France), Saab AB (Sweden), Aselsan A.S (Turkey), General Dynamic Corporation (US).",
+        "extracted_at": "2026-05-26T20:31:20.159575"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Saab AB est un groupe de défense et de sécurité suédois, distinct de l'ancien constructeur automobile Saab. Il dispose d'une filiale directe en France (Saab France SAS) et vend ses produits et service"
+  },
+  {
+    "canonical_name": "Aselsan A.S",
+    "aliases": [],
+    "country": "Turkey",
+    "segments": [],
+    "official_site": "https://www.aselsan.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Thales Group (France), Saab AB (Sweden), Aselsan A.S (Turkey), General Dynamic Corporation (US).",
+        "extracted_at": "2026-05-26T20:31:20.161794"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Aucun distributeur ou revendeur français identifié pour Aselsan dans les résultats de recherche. Aselsan exporte à l'international, mais la France n'apparaît pas comme un marché de distribution dédié "
+  },
+  {
+    "canonical_name": "General Dynamic Corporation",
+    "aliases": [],
+    "country": "US",
+    "segments": [],
+    "official_site": "https://www.gd.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/general-dynamics",
+      "instagram": null,
+      "youtube": null,
+      "twitter": "https://twitter.com/generaldynamics"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "General Dynamics European Land Systems (GDELS)",
+    "sources": [
+      {
+        "url": "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-104112064.html",
+        "snippet": "Saab AB (Sweden), Aselsan A.S (Turkey), General Dynamic Corporation (US).",
+        "extracted_at": "2026-05-26T20:31:20.163778"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: GDELS, a European business unit of General Dynamics headquartered in Madrid, distributes land systems (including exoskeleton solutions) across Europe. The group has direct commercial and support prese"
+  },
+  {
+    "canonical_name": "Ekso Bionics Holdings Inc.",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://eksobionics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eksobionics/",
+      "instagram": "https://www.instagram.com/eksobionics/",
+      "youtube": null,
+      "twitter": "https://twitter.com/EksoBionics"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Ekso Bionics’ 2024 merger with Lifeward united industrial and rehab portfolios.",
+        "extracted_at": "2026-05-26T20:34:09.983430"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Les résultats de recherche ne montrent aucune preuve d'un distributeur ou revendeur officiel en France. Ekso Bionics, bien que présent en Europe via sa filiale allemande (Ekso Bionics Europe GmbH), ne"
+  },
+  {
+    "canonical_name": "Parker Hannifin Corporation",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Parker Hannifin France SAS",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Exoskeleton Industry Leaders: CYBERDYNE Inc., Ekso Bionics Holdings Inc., Ottobock SE & Co. KGaA, Parker Hannifin Corporation, Sarcos Technology & Robotics Corporation",
+        "extracted_at": "2026-05-26T20:34:09.988393"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Parker Hannifin Corporation has a French subsidiary, Parker Hannifin France SAS, which acts as a local distributor for the brand in France. This is a separate legal entity from the US parent."
+  },
+  {
+    "canonical_name": "Sarcos Technology & Robotics Corporation",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Sarcos’ Guardian XO requires replacement packs every four hours while lifting 90 kg loads, eroding uptime benefits.",
+        "extracted_at": "2026-05-26T20:34:09.989746"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune preuve d'un distributeur français distinct. Le profil LinkedIn d'un employé basé en France suggère une présence locale mais ne constitue pas un partenariat de distribution distinct. Aucune ment"
+  },
+  {
+    "canonical_name": "Bioservo Technologies AB",
+    "aliases": [],
+    "country": "Sweden",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.bioservo.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bioservo-technologies",
+      "instagram": "https://www.instagram.com/bioservo_international",
+      "youtube": "https://www.youtube.com/channel/UCfNBUAD3eJ9LIbebESDAxFg",
+      "twitter": "https://twitter.com/bioservo"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "GOBIO / Ergo Diffusion / Loxam",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Bioservo’s tendon-driven Carbonhand glove secured EUR 10 million in Series B funding and achieved CE marking in 2024, extending grip-assist capabilities to industrial and clinical workflows.",
+        "extracted_at": "2026-05-26T20:34:09.994124"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Plusieurs accords de distribution en France sont confirmés. GOBIO (groupe EUROPETECHNOLOGIES) distribue l'Ironhand en exclusivité. Ergo Diffusion distribue le Carbonhand. Loxam propose la location d'I"
+  },
+  {
+    "canonical_name": "Innophys",
+    "aliases": [],
+    "country": "Japan",
+    "segments": [
+      "Passif lombaire"
+    ],
+    "official_site": "https://innophys.jp",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Révolubat",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Innophys began sales of Muscle Suit models in Slovakia and the Czech Republic.",
+        "extracted_at": "2026-05-26T20:34:10.003888"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Plusieurs sources confirment que la société française Révolubat distribue l'exosquelette Muscle Suit d'Innophys en France. La description de la fiche produit et une vidéo YouTube indiquent expliciteme"
+  },
+  {
+    "canonical_name": "Bioness Inc. (Bioventus)",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "À vérifier",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.3 Bioness In",
+        "extracted_at": "2026-05-26T20:34:10.009426"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Bioventus avait une filiale en France (Bioventus France, identifiée sur societe.com), ce qui aurait pu distribuer Bioness. Cependant, les résultats montrent une cession récente de l'activité Advanced "
+  },
+  {
+    "canonical_name": "Panasonic Corporation",
+    "aliases": [],
+    "country": "Japan",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Panasonic France",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.12 Panasonic",
+        "extracted_at": "2026-05-26T20:34:10.012766"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Panasonic Corporation maintient une filiale locale, Panasonic France, qui assure la distribution, le marketing et la vente de ses produits (incluant les solutions industrielles comme les exosquelettes"
+  },
+  {
+    "canonical_name": "Rehab-Robotics Co. Ltd.",
+    "aliases": [],
+    "country": "Hong Kong",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://rehab-robotics.com.hk",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rehab-robotics-company-limited",
+      "instagram": null,
+      "youtube": null,
+      "twitter": "https://twitter.com/RehabRoboticsCo"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.16 Rehab-Rob",
+        "extracted_at": "2026-05-26T20:34:10.015985"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune preuve d'un distributeur ou revendeur français pour Rehab-Robotics Co. Ltd. n'a été trouvée dans les résultats de recherche ni dans les connaissances générales. L'entreprise est mentionnée dans"
+  },
+  {
+    "canonical_name": "Seismic Powered Clothing",
+    "aliases": [],
+    "country": "USA",
+    "segments": [],
+    "official_site": "https://www.myseismic.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/myseismic",
+      "instagram": "https://www.instagram.com/myseismic/",
+      "youtube": null,
+      "twitter": "https://twitter.com/myseismic"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Company Profiles (includes Global level Overview, Market-level Overview, Core Segments, Financials, Strategic Information, Market Rank/Share, Products & Services, Recent Developments) 6.3.18 Seismic P",
+        "extracted_at": "2026-05-26T20:34:16.610885"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.1,
+    "notes": "FR: Aucun distributeur français n’est mentionné dans les résultats de recherche. La marque, basée aux États-Unis, communique en France via des communiqués traduits mais sans partenaire local identifié. La"
+  },
+  {
+    "canonical_name": "Samsung (GEMS Hip)",
+    "aliases": [],
+    "country": "South Korea",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://www.samsung.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/samsung-electronics-mena",
+      "instagram": "http://instagram.com/samsungtunisie",
+      "youtube": "https://www.youtube.com/user/SamsungMorocco",
+      "twitter": "https://x.com/samsung_libya"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Samsung Electronics France",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Samsung’s GEMS Hip was cleared by South Korean regulators for over-the-counter sale in 2024 at USD 3,750–7,500, providing a daily-use mobility aid without a prescription.",
+        "extracted_at": "2026-05-26T20:34:16.632062"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Samsung dispose d'une filiale française, Samsung Electronics France, qui assure la distribution de ses produits en France, et l'article sur GEMS Hip indique une prochaine commercialisation."
+  },
+  {
+    "canonical_name": "Hypershell (Omega)",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://hypershellofficial.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Innov8 Connect",
+    "sources": [
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+        "snippet": "Hypershell’s Omega sells at USD 799 and delivers 30 W of hip support for six-hour trail treks.",
+        "extracted_at": "2026-05-26T20:34:16.633951"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Les résultats de recherche confirment un partenariat stratégique de distribution en France avec Innov8 Group / Innov8 Connect, incluant des points de vente physiques visés (Fnac, Boulanger, Décathlon)"
+  },
+  {
+    "canonical_name": "ActiveLink",
+    "aliases": [],
+    "country": "Japan",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.050682"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: ActiveLink est un fabricant japonais d'exosquelettes (notamment le Power Loader). Les résultats de recherche fournis sont totalement hors sujet : aucun ne mentionne la marque ActiveLink dans le contex"
+  },
+  {
+    "canonical_name": "Hyundai Motor Company",
+    "aliases": [],
+    "country": "South Korea",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.hyundai.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/hyundai",
+      "youtube": "http://www.youtube.com/user/hyundaiworldwide",
+      "twitter": "https://twitter.com/hyundai_global"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.064837"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Hyundai Motor Company est principalement un constructeur automobile. Les résultats de recherche renvoient exclusivement à son réseau de concessionnaires automobiles en France (Hyundai Motor France). A"
+  },
+  {
+    "canonical_name": "Gogoa",
+    "aliases": [],
+    "country": "Spain",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.gogoa.eu",
+    "products_page": null,
+    "social": {
+      "linkedin": "http://linkedin.com/company/gogoa-exoesqueletos",
+      "instagram": "https://www.instagram.com/gogoa.eu",
+      "youtube": "https://www.youtube.com/@gogoa-exoesqueltos",
+      "twitter": "https://x.com/GogoaRobots"
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "GOGOA VE",
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "Other Major Key Players: ActiveLink (Panasonic Corporation), Cyberdyne, Inc., ReWalk Robotics, RB3D, Rex Bionics Plc., Suit X, Lockheed Martin Corporation, Hocoma, Ottobock SE & Co. KGaA, Noonee, Levi",
+        "extracted_at": "2026-05-26T20:36:48.066518"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Une entité légale française nommée 'GOGOA VE' est enregistrée à Épinay-sous-Sénart (91860), agissant comme filiale/distributeur du fabricant espagnol. De plus, la présence d'une page produit dédiée à "
+  },
+  {
+    "canonical_name": "Rehab Technologies IIT-INAIL",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://rehab.iit.it",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rehab-technologies-lab",
+      "instagram": "https://www.instagram.com/rehabtechlab",
+      "youtube": "https://www.youtube.com/channel/UCnLo8im1MsbUsVoVTc-APEw",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In February 2024, the new robotic exoskeleton for lower limbs, named TWIN, was designed and developed by Rehab Technologies IIT-INAIL, the joint laboratory between the Italian Institute of Technology ",
+        "extracted_at": "2026-05-26T20:36:48.075900"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Malgré une recherche ciblée, aucun distributeur ou revendeur français n'a été identifié pour Rehab Technologies IIT-INAIL. Les résultats de recherche renvoient vers des sites généralistes de matériel "
+  },
+  {
+    "canonical_name": "Svaya Robotics",
+    "aliases": [],
+    "country": "India",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://svayarobotics.com",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/svayarobotics-pvt-ltd",
+      "instagram": null,
+      "youtube": "https://www.youtube.com/@SvayaRobotics",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In March 2023, India's first homegrown exoskeleton and quadruped robots were launched by a Hyderabad-based company, Svaya Robotics, in collaboration with two DRDO labs, the R&DE (Research & Developmen",
+        "extracted_at": "2026-05-26T20:36:48.082138"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucun revendeur, distributeur ou partenaire spécifique en France n'a été trouvé dans les résultats de recherche. Le site officiel de Svaya Robotics mentionne une recherche active de distributeurs et i"
+  },
+  {
+    "canonical_name": "Festool",
+    "aliases": [],
+    "country": "Germany",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.festool.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": "https://www.instagram.com/festool",
+      "youtube": "https://www.youtube.com/user/festool",
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Festool France",
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In September 2024, in America, the ExoActive EXO 18 HPC 4, 0 I-Plus exoskeleton for construction-related tradespeople was planned to be launched by Festool.",
+        "extracted_at": "2026-05-26T20:36:48.083688"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Festool, a German brand, operates a direct French subsidiary (Festool France) located at 33 rue Gabriel, 77185 Lognes, which handles customer service and distribution. Multiple authorized French retai"
+  },
+  {
+    "canonical_name": "Arc'teryx",
+    "aliases": [],
+    "country": "Canada",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://arcteryx.com/ca/en",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Arc'teryx France",
+    "sources": [
+      {
+        "url": "https://www.precedenceresearch.com/exoskeleton-market",
+        "snippet": "In July 2024, $5000 exoskeleton hiking pants inspired by mountain goats were launched by Arc'teryx and Skip.",
+        "extracted_at": "2026-05-26T20:36:48.085109"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Arc'teryx operates a French subsidiary (Arc'teryx France) with its own website (arcteryx.com/fr/fr/) and physical stores, acting as the local distributor."
+  },
+  {
+    "canonical_name": "ARMASTEC PTE. LTD",
+    "aliases": [],
+    "country": "Singapore",
+    "segments": [],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:41:58.395442"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Les résultats de recherche ne montrent aucune mention d'un distributeur ou revendeur en France. La société ARMASTEC PTE. LTD. est basée à Singapour et ses canaux de vente semblent être directs (site o"
+  },
+  {
+    "canonical_name": "ActiveLink (Panasonic Corporation)",
+    "aliases": [],
+    "country": "Japan",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:41:58.407277"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune preuve d'un distributeur ou revendeur dédié à l'exosquelette ActiveLink en France n'a été trouvée dans les résultats de recherche. Bien que Panasonic France soit présente en tant que filiale lo"
+  },
+  {
+    "canonical_name": "RoboCT",
+    "aliases": [],
+    "country": "China",
+    "segments": [],
+    "official_site": "https://en.roboct.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.650627"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune mention de RoboCT dans les résultats de recherche, le site officiel est uniquement en anglais et ne référence aucun réseau de distribution en France. La marque chinoise ne semble pas avoir de r"
+  },
+  {
+    "canonical_name": "REEV SAS",
+    "aliases": [],
+    "country": "France",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://reev.care",
+    "products_page": null,
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/14826706/admin",
+      "instagram": "https://www.instagram.com/wearereev",
+      "youtube": "https://www.youtube.com/channel/UCH_OsQ40xYItwBqhXHWwrYA",
+      "twitter": "https://twitter.com/wearereev"
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "REEV SAS (entité française)",
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.653902"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: REEV SAS is a French-origin brand — direct French market presence."
+  },
+  {
+    "canonical_name": "IUVO",
+    "aliases": [],
+    "country": "Italy",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": "https://www.iuvo.company",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "WooCommerce",
+    "fr_distributor_status": "Oui",
+    "fr_distributor_name": "Comau France",
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "Key companies covered include Ekso Bionics, DIH Medical, ARMASTEC, Lockheed Martin, Hocoma, ActiveLink, Rex Bionics, Suit X, Cyberdyne, RB3D, ReWalk Robotics, German Bionic, Lifeward, Hypershell, Robo",
+        "extracted_at": "2026-05-26T20:42:06.656215"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: IUVO est une entreprise italienne spécialisée dans les exosquelettes, acquise majoritairement par Comau en 2019. Comau dispose d’une filiale française, Comau France SAS, qui distribue les produits d’a"
+  },
+  {
+    "canonical_name": "Sumbu",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Grand public"
+    ],
+    "official_site": "https://www.sumbu.tech",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "Shopify",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "At CES 2026, Sumbu showed off its Exo-S3 series of consumer exoskeletons for the first time. AI powers the lightweight leg support, which can be used for everyday movement, injury prevention, and outd",
+        "extracted_at": "2026-05-26T20:42:06.658212"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune mention de distributeur ou revendeur en France pour la marque d'exosquelettes Sumbu. Les résultats de recherche ne montrent que des entités sans rapport (personnes nommées Sumbu, auto-entrepren"
+  },
+  {
+    "canonical_name": "OYMotion Technology",
+    "aliases": [],
+    "country": "China",
+    "segments": [
+      "Médical"
+    ],
+    "official_site": "https://www.oymotion.com",
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": "site custom",
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://www.zionmarketresearch.com/report/exoskeleton-market",
+        "snippet": "in January 2026, OYMotion Technology and Melexis said they will work together to improve robot perception and control by combining OYMotion's system integration with Melexis' sensor technology. The go",
+        "extracted_at": "2026-05-26T20:42:06.663431"
+      },
+      {
+        "url": "https://veille-exo/curated",
+        "snippet": "curated as confirmed",
+        "extracted_at": "2026-05-26T16:00:00"
+      }
+    ],
+    "confidence_score": 0.3,
+    "notes": "FR: Aucune mention d'un distributeur, revendeur ou filiale en France dans les résultats de recherche. L'entreprise semble vendre ses produits via son site officiel et des plateformes comme Alibaba, sans p"
+  }
+]

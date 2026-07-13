@@ -1,0 +1,68 @@
+[
+  {
+    "canonical_name": "Auxivo",
+    "aliases": [],
+    "country": "Switzerland",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "CarrySuit\nAuxivo\nDeltaSuit\nAuxivo\nEduExo Lite\nAuxivo\nEduExo Pro\nAuxivo\nLiftSuit\nAuxivo\nOmniSuit\nAuxivo",
+        "extracted_at": "2026-05-26T10:39:38.149783"
+      },
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "ExR Becomes an Auxivo Educational Exoskeleton Partner for EduExo Pro",
+        "extracted_at": "2026-05-26T10:40:25.301416"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": ""
+  },
+  {
+    "canonical_name": "Crimson Dynamics",
+    "aliases": [],
+    "country": "USA",
+    "segments": [
+      "Industriel B2B"
+    ],
+    "official_site": null,
+    "products_page": null,
+    "social": {
+      "linkedin": null,
+      "instagram": null,
+      "youtube": null,
+      "twitter": null
+    },
+    "ecommerce_platform": null,
+    "fr_distributor_status": "Non",
+    "fr_distributor_name": null,
+    "sources": [
+      {
+        "url": "https://exoskeletonreport.com/product-category/exoskeleton-catalog/",
+        "snippet": "CDYB-Fit\nCrimson Dynamics\nCDYS-S2\nCrimson Dynamics",
+        "extracted_at": "2026-05-26T10:39:38.149993"
+      },
+      {
+        "url": "https://exoskeletonreport.com/",
+        "snippet": "Automated ads removed today thanks to: Visit Crimson Dynamics",
+        "extracted_at": "2026-05-26T10:40:25.301920"
+      }
+    ],
+    "confidence_score": 0.4,
+    "notes": ""
+  }
+]

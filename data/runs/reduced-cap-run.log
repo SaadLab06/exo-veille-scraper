@@ -1,0 +1,8 @@
+E:\Saad\actors\src\main.py:133: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  started_at = datetime.utcnow()
+2026-05-26 11:35:58 [info     ] run_all_start                  run_id=2ecedd39
+2026-05-26 11:35:58 [info     ] discovery_start                known_actors=30 seed_urls=6
+2026-05-26 11:35:58 [info     ] discovery_iteration_start      iteration=1 urls=6
+2026-05-26 11:35:59 [warning  ] http_error                     status=403 url=https://en.wikipedia.org/wiki/Powered_exoskeleton
+2026-05-26 11:35:59 [warning  ] http_error                     status=403 url=https://www.therobotreport.com/category/exoskeletons/
+2026-05-26 11:36:00 [warning  ] http_error                     status=404 url=https://wearablerobotics.com/members/
