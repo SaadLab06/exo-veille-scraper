@@ -1,0 +1,67 @@
+
+# ---- added by omni_upload: deps/build ----
+node_modules/
+.next/
+dist/
+build/
+out/
+vendor/
+target/
+.turbo/
+.cache/
+.parcel-cache/
+# python
+venv/
+.venv/
+env/
+*-env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# ---- secrets (do NOT commit) ----
+.env
+.env.*
+!*.example
+!*.sample
+!*.template
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+credentials.json
+service-account*.json
+# ---- big binaries / artifacts ----
+*.exe
+*.dll
+*.pyd
+*.rlib
+*.rmeta
+*.lib
+*.so
+*.dylib
+*.o
+*.a
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.zip
+*.7z
+*.rar
+*.iso
+*.dmg
+*.db
+*.sqlite
+*.sqlite3
+*.blend
+*.blend1
+# ---- os/tooling noise ----
+.DS_Store
+Thumbs.db
+excalidraw.log
+.tokensave/
+.tools/
+.omc/
